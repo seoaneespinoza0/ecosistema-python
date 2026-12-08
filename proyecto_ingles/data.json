@@ -1,0 +1,915 @@
+{
+  "chunks": [
+    {
+      "id": 1,
+      "d": "Strategy Delivery",
+      "s": "Baseline Coaching",
+      "en": "turn X into Y",
+      "es": "convertir X en Y",
+      "ex": "Turn raw data into actionable business knowledge."
+    },
+    {
+      "id": 2,
+      "d": "Executive Framing",
+      "s": "Baseline Coaching",
+      "en": "from my point of view",
+      "es": "desde mi punto de vista",
+      "ex": "From my point of view, aligning stakeholders early mitigates delivery risk."
+    },
+    {
+      "id": 3,
+      "d": "Executive Framing",
+      "s": "Kimi Session 1",
+      "en": "started with a diagnosis and ended with a four-year strategic plan",
+      "es": "comenzó con un diagnóstico y terminó con un plan estratégico de 4 años",
+      "ex": "At Ultraval I led a project that started with a diagnosis and ended with a four-year strategic plan."
+    },
+    {
+      "id": 4,
+      "d": "Stakeholder Management",
+      "s": "Kimi Session 1",
+      "en": "engage with stakeholders",
+      "es": "trabajar de cara a los stakeholders",
+      "ex": "That project required me to engage with stakeholders and operators at every level."
+    },
+    {
+      "id": 5,
+      "d": "Leadership",
+      "s": "Kimi Session 1",
+      "en": "make a real impact",
+      "es": "generar impacto real",
+      "ex": "Active listening is what allows a leader to make a real impact."
+    },
+    {
+      "id": 6,
+      "d": "Personal Brand",
+      "s": "Kimi Session 1",
+      "en": "lifelong learner",
+      "es": "aprendiz permanente",
+      "ex": "I'm a lifelong learner — right now I'm even learning Python in English."
+    },
+    {
+      "id": 7,
+      "d": "Stakeholder Management",
+      "s": "Kimi Session 2",
+      "en": "win someone over",
+      "es": "ganarse a alguien",
+      "ex": "My challenge was to win the President over without dismissing his experience."
+    },
+    {
+      "id": 8,
+      "d": "Digital Transformation",
+      "s": "Kimi Session 2",
+      "en": "reluctant to change",
+      "es": "reacio al cambio",
+      "ex": "He was close to retirement and reluctant to change."
+    },
+    {
+      "id": 9,
+      "d": "Digital Transformation",
+      "s": "Kimi Session 2",
+      "en": "information travels faster than cash",
+      "es": "la información viaja más rápido que el efectivo",
+      "ex": "The bank can move and invest immediately because information travels faster than cash."
+    },
+    {
+      "id": 10,
+      "d": "Strategy Delivery",
+      "s": "Kimi Session 3",
+      "en": "limit work in progress (WIP)",
+      "es": "limitar el trabajo en curso",
+      "ex": "We limited WIP and for the first time projects actually got finished."
+    },
+    {
+      "id": 11,
+      "d": "Enterprise Architecture",
+      "s": "Kimi Session 3",
+      "en": "siloed data sources",
+      "es": "fuentes de datos aisladas",
+      "ex": "They had twelve siloed data sources; we consolidated them into one data lake."
+    },
+    {
+      "id": 12,
+      "d": "Strategy Delivery",
+      "s": "Kimi Session 3",
+      "en": "give ownership back to the business",
+      "es": "devolver el protagonismo a negocio",
+      "ex": "My first move was to give ownership back to the business owners."
+    },
+    {
+      "id": 13,
+      "d": "Executive Framing",
+      "s": "Kimi Session 4",
+      "en": "isn't just about X — it's about Y",
+      "es": "no se trata solo de X sino de Y",
+      "ex": "Digital transformation isn't just about cutting costs — it's about creating value."
+    },
+    {
+      "id": 14,
+      "d": "Personal Brand",
+      "s": "Kimi Session 4",
+      "en": "see myself + gerund (-ing)",
+      "es": "visualizarse haciendo algo",
+      "ex": "I see myself leading a technology department or working as a strategy delivery consultant."
+    },
+    {
+      "id": 15,
+      "d": "Strategy Delivery",
+      "s": "Kimi Session 4",
+      "en": "saw it firsthand",
+      "es": "lo vivió de primera mano",
+      "ex": "During the ERP implementation I saw the impact of automation firsthand."
+    },
+    {
+      "id": 16,
+      "d": "Strategy Delivery",
+      "s": "Kimi Session 4",
+      "en": "strategic foresight",
+      "es": "visión estratégica anticipatoria",
+      "ex": "I organize the future of the organization through strategic foresight."
+    },
+    {
+      "id": 17,
+      "d": "Strategy Delivery",
+      "s": "Qwen Coaching",
+      "en": "formulate a strategic roadmap",
+      "es": "formular una hoja de ruta estratégica",
+      "ex": "I formulated a strategic roadmap to modernize the legacy system leveraging Python automation."
+    },
+    {
+      "id": 18,
+      "d": "Enterprise Architecture",
+      "s": "Qwen Coaching",
+      "en": "legacy infrastructure constraints",
+      "es": "limitaciones de infraestructura heredada",
+      "ex": "Due to legacy infrastructure constraints we migrated critical processes to Python-based automation."
+    },
+    {
+      "id": 19,
+      "d": "Data & BI",
+      "s": "Qwen Coaching",
+      "en": "disparate data silos",
+      "es": "silos de datos aislados",
+      "ex": "We were struggling with disparate data silos across different departments."
+    },
+    {
+      "id": 20,
+      "d": "Data & BI",
+      "s": "Qwen Coaching",
+      "en": "Single Source of Truth (SSOT)",
+      "es": "fuente única de verdad",
+      "ex": "Our goal was to establish a Single Source of Truth for all financial metrics."
+    },
+    {
+      "id": 21,
+      "d": "Strategy Delivery",
+      "s": "Qwen Coaching",
+      "en": "mitigate operational risk",
+      "es": "mitigar el riesgo operativo",
+      "ex": "Automating these workflows helped us mitigate operational risks associated with manual entry."
+    },
+    {
+      "id": 22,
+      "d": "Data & BI",
+      "s": "Qwen Coaching",
+      "en": "actionable insights",
+      "es": "hallazgos accionables",
+      "ex": "Instead of static reports we delivered actionable insights via interactive dashboards."
+    },
+    {
+      "id": 23,
+      "d": "International Cooperation",
+      "s": "Qwen Coaching",
+      "en": "regulatory compliance",
+      "es": "cumplimiento normativo",
+      "ex": "We ensured full regulatory compliance with EU and IDB standards throughout the lifecycle."
+    },
+    {
+      "id": 24,
+      "d": "Stakeholder Management",
+      "s": "Qwen Coaching",
+      "en": "stakeholder alignment",
+      "es": "alineación de stakeholders",
+      "ex": "My focus was on maintaining stakeholder alignment between technical teams and government officials."
+    },
+    {
+      "id": 25,
+      "d": "Risk & Governance",
+      "s": "Qwen Coaching",
+      "en": "risk mitigation strategy",
+      "es": "estrategia de mitigación de riesgos",
+      "ex": "Implementing Quality Gates became our key risk mitigation strategy."
+    },
+    {
+      "id": 26,
+      "d": "Executive Framing",
+      "s": "Qwen Coaching",
+      "en": "bridge the gap",
+      "es": "cerrar la brecha / conectar dos mundos",
+      "ex": "I helped bridge the gap between agile development needs and rigid institutional frameworks."
+    },
+    {
+      "id": 27,
+      "d": "Stakeholder Management",
+      "s": "Qwen Coaching",
+      "en": "secure executive buy-in",
+      "es": "conseguir aprobación ejecutiva",
+      "ex": "Presenting data-driven insights allowed me to secure executive buy-in for the new architecture."
+    },
+    {
+      "id": 28,
+      "d": "Strategy Delivery",
+      "s": "Qwen Coaching",
+      "en": "end-to-end visibility",
+      "es": "visibilidad de extremo a extremo",
+      "ex": "We established end-to-end visibility across our supply chain operations."
+    },
+    {
+      "id": 29,
+      "d": "Strategy Delivery",
+      "s": "Qwen Coaching",
+      "en": "measurable ROI",
+      "es": "retorno de inversión medible",
+      "ex": "Every initiative was tied to a measurable ROI ensuring budget justification."
+    },
+    {
+      "id": 30,
+      "d": "Enterprise Architecture",
+      "s": "Qwen Coaching",
+      "en": "resilient infrastructure",
+      "es": "infraestructura resiliente",
+      "ex": "Designing a resilient infrastructure ensures continuity despite market volatility."
+    },
+    {
+      "id": 31,
+      "d": "Enterprise Architecture",
+      "s": "Qwen Coaching",
+      "en": "from gatekeeper to enabler",
+      "es": "de guardián a facilitador estratégico",
+      "ex": "I shifted my approach from a traditional gatekeeper to a strategic enabler for business agility."
+    },
+    {
+      "id": 32,
+      "d": "Enterprise Architecture",
+      "s": "Qwen Coaching",
+      "en": "business capability mapping",
+      "es": "mapeo de capacidades de negocio",
+      "ex": "By utilizing business capability mapping we identified redundancies across legacy systems."
+    },
+    {
+      "id": 33,
+      "d": "Enterprise Architecture",
+      "s": "Qwen Coaching",
+      "en": "composable architecture",
+      "es": "arquitectura modular / componible",
+      "ex": "I advocated for a composable architecture that lets us swap components without disrupting operations."
+    },
+    {
+      "id": 34,
+      "d": "Enterprise Architecture",
+      "s": "Qwen Coaching",
+      "en": "tech debt remediation",
+      "es": "remediación de deuda técnica",
+      "ex": "Our roadmap prioritized tech debt remediation in high-risk areas before scaling cloud features."
+    },
+    {
+      "id": 35,
+      "d": "Enterprise Architecture",
+      "s": "Qwen Coaching",
+      "en": "strategic alignment layer",
+      "es": "capa de alineación estratégica",
+      "ex": "I focus on establishing a strategic alignment layer to ensure technical decisions drive business value."
+    },
+    {
+      "id": 36,
+      "d": "Digital Transformation",
+      "s": "Gemini Acordeón",
+      "en": "create value from technology",
+      "es": "generar valor a partir de la tecnología",
+      "ex": "We don't create value from technology merely by buying licenses; we re-architect how workflows operate."
+    },
+    {
+      "id": 37,
+      "d": "Enterprise Architecture",
+      "s": "Gemini Acordeón",
+      "en": "data and underlying systems",
+      "es": "los datos y los sistemas subyacentes",
+      "ex": "GenAI won't rescue an enterprise if its data and underlying systems are fragmented or unreliable."
+    },
+    {
+      "id": 38,
+      "d": "AI & Governance",
+      "s": "Gemini Acordeón",
+      "en": "human-in-the-loop oversight",
+      "es": "supervisión humana en el circuito",
+      "ex": "High-risk decisions should retain human-in-the-loop oversight to catch edge cases and bias."
+    },
+    {
+      "id": 39,
+      "d": "Leadership",
+      "s": "Gemini Acordeón",
+      "en": "raise the bar across teams",
+      "es": "elevar el estándar en todos los equipos",
+      "ex": "Standardizing architectural playbooks can raise the bar across teams."
+    },
+    {
+      "id": 40,
+      "d": "Leadership",
+      "s": "Gemini Acordeón",
+      "en": "reduce cognitive load",
+      "es": "reducir la carga cognitiva",
+      "ex": "Automating routine documentation helps architects reduce cognitive load and focus on trade-offs."
+    },
+    {
+      "id": 41,
+      "d": "AI & Governance",
+      "s": "Gemini Acordeón",
+      "en": "governed experimentation",
+      "es": "experimentación con gobernanza",
+      "ex": "Rather than banning tools outright we encourage governed experimentation inside approved sandboxes."
+    },
+    {
+      "id": 42,
+      "d": "Enterprise Architecture",
+      "s": "Gemini Acordeón",
+      "en": "centralized versus decentralized governance",
+      "es": "gobernanza centralizada frente a descentralizada",
+      "ex": "Balancing centralized versus decentralized governance prevents both bottlenecks and shadow IT sprawl."
+    },
+    {
+      "id": 43,
+      "d": "Enterprise Architecture",
+      "s": "Gemini Acordeón",
+      "en": "fit-for-purpose architecture",
+      "es": "arquitectura adecuada al propósito",
+      "ex": "A fit-for-purpose architecture pairs deterministic rules with ML only where probabilistic reasoning adds value."
+    },
+    {
+      "id": 44,
+      "d": "Strategy Delivery",
+      "s": "Gemini Acordeón",
+      "en": "bridge the gap from lab to production",
+      "es": "cerrar la brecha del laboratorio a producción",
+      "ex": "The hardest part of enterprise AI is bridging the gap from lab to production at scale."
+    },
+    {
+      "id": 45,
+      "d": "Risk & Governance",
+      "s": "Gemini Acordeón",
+      "en": "calibrate risk tolerance",
+      "es": "calibrar la tolerancia al riesgo",
+      "ex": "Before scaling automation leadership has to calibrate risk tolerance around accuracy and explainability."
+    },
+    {
+      "id": 46,
+      "d": "Leadership",
+      "s": "Gemini Acordeón",
+      "en": "foster a growth mindset",
+      "es": "fomentar una mentalidad de crecimiento",
+      "ex": "Upskilling staff requires leaders to foster a growth mindset rather than framing automation as a threat."
+    },
+    {
+      "id": 47,
+      "d": "Enterprise Architecture",
+      "s": "Gemini Acordeón",
+      "en": "incremental modernization",
+      "es": "modernización incremental",
+      "ex": "Incremental modernization lets us retire legacy technical debt while delivering measurable business wins."
+    },
+    {
+      "id": 48,
+      "d": "Change Management",
+      "s": "Gemini Acordeón",
+      "en": "align incentives and workflows",
+      "es": "alinear incentivos y flujos de trabajo",
+      "ex": "Poor employee adoption usually signals that we haven't aligned incentives and workflows with the new platform."
+    },
+    {
+      "id": 49,
+      "d": "Enterprise Architecture",
+      "s": "Gemini Acordeón",
+      "en": "enforce engineering standards",
+      "es": "hacer cumplir los estándares de ingeniería",
+      "ex": "Automated checks and AI-assisted reviews can enforce engineering standards without slowing delivery."
+    },
+    {
+      "id": 50,
+      "d": "Strategy Delivery",
+      "s": "Gemini Acordeón",
+      "en": "build organizational capability",
+      "es": "construir capacidad organizacional",
+      "ex": "True digital maturity means we build organizational capability to adapt repeatedly, not just ship one project."
+    },
+    {
+      "id": 51,
+      "d": "Leadership",
+      "s": "Simon Sinek (Dec 6)",
+      "en": "ownership over obedience",
+      "es": "apropiación por encima de la obediencia",
+      "ex": "In our transformation office we fostered ownership over obedience so business leaders drove priorities."
+    },
+    {
+      "id": 52,
+      "d": "Leadership",
+      "s": "Simon Sinek (Dec 6)",
+      "en": "move the needle",
+      "es": "mover la aguja / generar impacto real",
+      "ex": "We measure our sprint not by tasks checked off but by how much we move the needle for customers."
+    },
+    {
+      "id": 53,
+      "d": "Leadership",
+      "s": "Simon Sinek (Dec 6)",
+      "en": "earn commitment vs demand compliance",
+      "es": "ganar compromiso vs exigir cumplimiento",
+      "ex": "Instead of demanding compliance with TOGAF rules I earned commitment by showing business value."
+    },
+    {
+      "id": 54,
+      "d": "Strategy Delivery",
+      "s": "Simon Sinek (Dec 6)",
+      "en": "play the long game",
+      "es": "jugar a largo plazo",
+      "ex": "Enterprise architecture requires playing the long game rather than chasing quick wins."
+    },
+    {
+      "id": 55,
+      "d": "Leadership",
+      "s": "Simon Sinek (Dec 6)",
+      "en": "psychological safety",
+      "es": "seguridad psicológica",
+      "ex": "Creating psychological safety allowed teams to flag legacy risks early without fear."
+    },
+    {
+      "id": 56,
+      "d": "Strategy Delivery",
+      "s": "Simon Sinek (Dec 6)",
+      "en": "ownership of outcomes",
+      "es": "responsabilidad sobre los resultados",
+      "ex": "As a leader I shift teams from ownership of tasks to ownership of outcomes."
+    },
+    {
+      "id": 57,
+      "d": "Risk & Governance",
+      "s": "Simon Sinek (Dec 6)",
+      "en": "cut corners",
+      "es": "tomar atajos / bajar la calidad",
+      "ex": "We refused to cut corners on data governance even under tight release deadlines."
+    },
+    {
+      "id": 58,
+      "d": "Leadership",
+      "s": "Simon Sinek (Dec 6)",
+      "en": "pass blame",
+      "es": "echar la culpa a otros",
+      "ex": "When a migration stalled I took accountability rather than letting teams pass blame."
+    },
+    {
+      "id": 59,
+      "d": "Stakeholder Management",
+      "s": "Simon Sinek (Dec 6)",
+      "en": "chain reaction of trust",
+      "es": "reacción en cadena de confianza",
+      "ex": "Once Finance saw clean KPIs it triggered a chain reaction of trust across business units."
+    },
+    {
+      "id": 60,
+      "d": "Enterprise Architecture",
+      "s": "Simon Sinek (Dec 6)",
+      "en": "connect the dots",
+      "es": "conectar los puntos / ver el panorama completo",
+      "ex": "My role as an architect is to connect the dots between daily IT execution and corporate strategy."
+    },
+    {
+      "id": 61,
+      "d": "Executive Presence",
+      "s": "Peter Sage TEDx (Dec 7)",
+      "en": "break through the glass ceiling",
+      "es": "romper el techo de cristal",
+      "ex": "Upgrading to C2 English helps me break through the glass ceiling for global EA roles."
+    },
+    {
+      "id": 62,
+      "d": "Critical Thinking",
+      "s": "Peter Sage TEDx (Dec 7)",
+      "en": "dynamic tension between X and Y",
+      "es": "tensión dinámica entre X e Y",
+      "ex": "Leaders must manage the dynamic tension between operational comfort and strategic growth."
+    },
+    {
+      "id": 63,
+      "d": "Leadership",
+      "s": "Peter Sage TEDx (Dec 7)",
+      "en": "creatures of habit",
+      "es": "seres de hábitos",
+      "ex": "Organizations are creatures of habit so change management must redesign daily workflows."
+    },
+    {
+      "id": 64,
+      "d": "Change Management",
+      "s": "Peter Sage TEDx (Dec 7)",
+      "en": "environment trumps will",
+      "es": "el entorno supera a la voluntad",
+      "ex": "Environment trumps will—that is why governance guardrails matter more than good intentions."
+    },
+    {
+      "id": 65,
+      "d": "Executive Presence",
+      "s": "Peter Sage TEDx (Dec 7)",
+      "en": "retain your center in chaos",
+      "es": "mantener la calma y el centro en el caos",
+      "ex": "During critical production cutovers an architect must retain their center when everything breaks down."
+    },
+    {
+      "id": 66,
+      "d": "Leadership",
+      "s": "Peter Sage TEDx (Dec 7)",
+      "en": "be the example and the invitation",
+      "es": "ser el ejemplo y la invitación",
+      "ex": "Real transformation happens when leadership becomes the example and the invitation not an imposition."
+    },
+    {
+      "id": 67,
+      "d": "Change Management",
+      "s": "Peter Sage TEDx (Dec 7)",
+      "en": "hardwired for comfort",
+      "es": "programado para la comodidad",
+      "ex": "Legacy teams are hardwired for comfort which explains initial resistance to cloud migration."
+    },
+    {
+      "id": 68,
+      "d": "Executive Framing",
+      "s": "Peter Sage TEDx (Dec 7)",
+      "en": "prime real estate",
+      "es": "recurso más valioso / espacio prioritario",
+      "ex": "Executive attention is prime real estate so dashboards must surface only actionable insights."
+    },
+    {
+      "id": 69,
+      "d": "Strategy Delivery",
+      "s": "Peter Sage TEDx (Dec 7)",
+      "en": "turn it around",
+      "es": "darle la vuelta / revertir la situación",
+      "ex": "By automating data cleansing with Python we were able to turn around unreliable reporting in weeks."
+    },
+    {
+      "id": 70,
+      "d": "Executive Presence",
+      "s": "Peter Sage TEDx (Dec 7)",
+      "en": "eye of the storm",
+      "es": "el ojo de la tormenta",
+      "ex": "In stakeholder conflicts I stay in the eye of the storm to keep technical and business teams aligned."
+    },
+    {
+      "id": 71,
+      "d": "Leadership",
+      "s": "Speaking Gym 1",
+      "en": "inherit a struggling team",
+      "es": "heredar un equipo con dificultades",
+      "ex": "At SINSA I inherited a struggling quality team that had gone through two leaders."
+    },
+    {
+      "id": 72,
+      "d": "Change Management",
+      "s": "Speaking Gym 1",
+      "en": "merge cross-functional teams",
+      "es": "fusionar equipos multifuncionales",
+      "ex": "When we merged both teams my priority was aligning them around shared metrics."
+    },
+    {
+      "id": 73,
+      "d": "Leadership",
+      "s": "Speaking Gym 1",
+      "en": "build an environment of trust",
+      "es": "construir un entorno de confianza",
+      "ex": "Sustainable governance isn't about punishment—it's about building an environment of trust."
+    },
+    {
+      "id": 74,
+      "d": "Stakeholder Management",
+      "s": "Speaking Gym 1",
+      "en": "gain visibility",
+      "es": "ganar visibilidad",
+      "ex": "As the team gained visibility with the board their engagement skyrocketed."
+    },
+    {
+      "id": 75,
+      "d": "Leadership",
+      "s": "Speaking Gym 1",
+      "en": "take pride in their results",
+      "es": "sentirse orgulloso de sus resultados",
+      "ex": "Once they felt safe they started taking real pride in their results."
+    },
+    {
+      "id": 76,
+      "d": "Strategy Delivery",
+      "s": "Speaking Gym 1",
+      "en": "accelerate overall throughput",
+      "es": "acelerar el flujo / rendimiento general",
+      "ex": "Eliminating early requirement bottlenecks accelerated overall project throughput."
+    }
+  ],
+  "errors": [
+    {
+      "id": 1,
+      "said": "I gonna continue",
+      "correct": "I'll move on to",
+      "rule": "'gonna' is too informal for executive interviews",
+      "rec": false
+    },
+    {
+      "id": 2,
+      "said": "In that point of me",
+      "correct": "From my point of view",
+      "rule": "Never use 'in that point of' (use 'From my point of view' or 'In my view')",
+      "rec": true
+    },
+    {
+      "id": 3,
+      "said": "close to retired",
+      "correct": "close to retirement",
+      "rule": "'close to' + noun; past: 'he was close'",
+      "rec": false
+    },
+    {
+      "id": 4,
+      "said": "how he obtained in the past",
+      "correct": "the way he always had",
+      "rule": "'the way' + past perfect ('had obtained')",
+      "rec": false
+    },
+    {
+      "id": 5,
+      "said": "data integrate knowledge and data obtain",
+      "correct": "turn data into business knowledge",
+      "rule": "Use chunk 'turn X into Y'",
+      "rec": false
+    },
+    {
+      "id": 6,
+      "said": "remove the constraints and obstacle of a constraints",
+      "correct": "remove the constraints and obstacles",
+      "rule": "Avoid repeating noun; keep consistent plural",
+      "rec": false
+    },
+    {
+      "id": 7,
+      "said": "I work as electronic engineer for twenty years",
+      "correct": "I've worked as an electronics engineer for twenty years",
+      "rule": "Duration up to present = present perfect; article 'an'",
+      "rec": false
+    },
+    {
+      "id": 8,
+      "said": "Recently I work in...",
+      "correct": "Most recently, I worked / I led",
+      "rule": "Closed past period = simple past",
+      "rec": false
+    },
+    {
+      "id": 9,
+      "said": "business plan... over to next four year",
+      "correct": "a four-year strategic plan",
+      "rule": "Hyphenated compound adjectives use singular noun",
+      "rec": false
+    },
+    {
+      "id": 10,
+      "said": "led me enter director with",
+      "correct": "led me to engage directly with",
+      "rule": "'lead someone to + verb'; 'directly' != 'director'",
+      "rec": false
+    },
+    {
+      "id": 11,
+      "said": "I produce a line in priorities",
+      "correct": "I set a clear line of priorities",
+      "rule": "Collocation: 'set priorities' + 'line of'",
+      "rec": false
+    },
+    {
+      "id": 12,
+      "said": "interact all the value chain",
+      "correct": "work across the entire value chain",
+      "rule": "Use 'across' for full chains/processes; 'interact with'",
+      "rec": false
+    },
+    {
+      "id": 13,
+      "said": "implicate all the organization",
+      "correct": "involve the whole organization",
+      "rule": "False friend: 'implicate' means incriminate",
+      "rec": false
+    },
+    {
+      "id": 14,
+      "said": "appreciated for the company",
+      "correct": "appreciated by the company",
+      "rule": "Passive agent uses 'by'",
+      "rec": false
+    },
+    {
+      "id": 15,
+      "said": "sources of data separated",
+      "correct": "siloed data sources",
+      "rule": "Executive/CTO term is 'siloed data sources'",
+      "rec": false
+    },
+    {
+      "id": 16,
+      "said": "the latter lake",
+      "correct": "the data lake",
+      "rule": "Fixed term: 'data lake'",
+      "rec": false
+    },
+    {
+      "id": 17,
+      "said": "protagonism to the business owner",
+      "correct": "ownership back to the business",
+      "rule": "False friend from 'protagonismo'; use 'ownership'",
+      "rec": true
+    },
+    {
+      "id": 18,
+      "said": "a electronic engineer",
+      "correct": "an electronics engineer",
+      "rule": "Use 'an' before vowel sounds",
+      "rec": true
+    },
+    {
+      "id": 19,
+      "said": "in some point",
+      "correct": "at some point",
+      "rule": "Fixed preposition: 'at some point'",
+      "rec": false
+    },
+    {
+      "id": 20,
+      "said": "started to know the impact",
+      "correct": "saw the impact firsthand",
+      "rule": "'know' != understand impact; use 'saw firsthand'",
+      "rec": false
+    },
+    {
+      "id": 21,
+      "said": "give me the opportunity (in past)",
+      "correct": "gave me the opportunity",
+      "rule": "Past tense subject agreement",
+      "rec": false
+    },
+    {
+      "id": 22,
+      "said": "digitalization",
+      "correct": "digital transformation",
+      "rule": "Use target industry term 'digital transformation'",
+      "rec": false
+    },
+    {
+      "id": 23,
+      "said": "the dropout for the operation",
+      "correct": "the output of operations",
+      "rule": "Vocabulary: 'output' != 'dropout'",
+      "rec": false
+    },
+    {
+      "id": 24,
+      "said": "I notice myself lead",
+      "correct": "I see myself leading",
+      "rule": "Perception verb 'see myself' + gerund",
+      "rec": false
+    },
+    {
+      "id": 25,
+      "said": "strategy forecast",
+      "correct": "strategic foresight",
+      "rule": "Fixed strategic collocation: 'strategic foresight'",
+      "rec": false
+    },
+    {
+      "id": 26,
+      "said": "cover the data",
+      "correct": "consolidate the data",
+      "rule": "Ambiguous verb; use consolidate or standardize",
+      "rec": false
+    },
+    {
+      "id": 27,
+      "said": "data government",
+      "correct": "data governance",
+      "rule": "Lexical error: 'governance' not 'government'",
+      "rec": false
+    },
+    {
+      "id": 28,
+      "said": "as a Python",
+      "correct": "using Python / via Python scripts",
+      "rule": "Preposition/grammar: use 'using Python'",
+      "rec": false
+    },
+    {
+      "id": 29,
+      "said": "amazing (report)",
+      "correct": "robust / reliable / actionable",
+      "rule": "Too informal for executive register",
+      "rec": false
+    },
+    {
+      "id": 30,
+      "said": "garantizar",
+      "correct": "ensure / guarantee",
+      "rule": "Avoid Spanglish; use ensure or guarantee",
+      "rec": false
+    },
+    {
+      "id": 31,
+      "said": "comprometido (in risk context)",
+      "correct": "at risk / compromised",
+      "rule": "Avoid literal Spanglish translation",
+      "rec": false
+    },
+    {
+      "id": 32,
+      "said": "duty (for role/focus)",
+      "correct": "responsibility / accountability / role",
+      "rule": "'Duty' sounds military/bureaucratic in corporate English",
+      "rec": false
+    },
+    {
+      "id": 33,
+      "said": "trainee (for training)",
+      "correct": "training sessions / workshops",
+      "rule": "'Trainee' is the person receiving training, not the session",
+      "rec": false
+    },
+    {
+      "id": 34,
+      "said": "implication (for impact)",
+      "correct": "impact / outcome / value",
+      "rule": "False friend; use impact or outcome",
+      "rec": false
+    },
+    {
+      "id": 35,
+      "said": "wave (for phase)",
+      "correct": "phase / stream / iteration",
+      "rule": "Wrong term in project/architecture context",
+      "rec": false
+    },
+    {
+      "id": 36,
+      "said": "they doesn't be / don't be confidence",
+      "correct": "they weren't confident",
+      "rule": "Never use doesn't/don't with 'be'; use weren't + adjective",
+      "rec": false
+    },
+    {
+      "id": 37,
+      "said": "his demand / her results (for a team)",
+      "correct": "their demands / their results",
+      "rule": "Teams are plural in English; always use 'their', not his/her",
+      "rec": true
+    },
+    {
+      "id": 38,
+      "said": "very scary about",
+      "correct": "very scared / anxious about",
+      "rule": "'Scary' causes fear; 'scared' is how a person feels",
+      "rec": false
+    },
+    {
+      "id": 39,
+      "said": "when both team get fused",
+      "correct": "when both teams merged",
+      "rule": "Teams 'merge' (not get fused)",
+      "rec": false
+    },
+    {
+      "id": 40,
+      "said": "before of me",
+      "correct": "before me",
+      "rule": "Never add 'of' after 'before'",
+      "rec": false
+    },
+    {
+      "id": 41,
+      "said": "they win a visibility",
+      "correct": "they gained visibility",
+      "rule": "Collocation is 'gain visibility' (uncountable; no 'a')",
+      "rec": false
+    },
+    {
+      "id": 42,
+      "said": "They has the quality to",
+      "correct": "They had the capability to",
+      "rule": "Subject-verb agreement: 'they' takes have/had, never has",
+      "rec": false
+    },
+    {
+      "id": 43,
+      "said": "improvement was to confidence",
+      "correct": "the biggest shift was in confidence",
+      "rule": "Preposition: shift or boost 'in' confidence",
+      "rec": false
+    }
+  ]
+}

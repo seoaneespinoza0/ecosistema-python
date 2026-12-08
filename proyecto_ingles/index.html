@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Executive English Accelerator — Local Ecosystem</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Inter', sans-serif; background-color: #f8fafc; color: #0f172a; }
+    .perspective-1000 { perspective: 1000px; }
+    .preserve-3d { transform-style: preserve-3d; transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1); }
+    .backface-hidden { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+    .rotate-y-180 { transform: rotateY(180deg); }
+    .card-flipped { transform: rotateY(180deg); }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+  <header class="bg-slate-900 text-white border-b border-slate-800 sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-lg bg-indigo-500 flex items-center justify-center font-bold text-white shadow-sm">C2</div>
+        <div>
+          <h1 class="text-base sm:text-lg font-bold tracking-tight leading-tight">Executive English Accelerator</h1>
+          <p class="text-xs text-slate-400">Local Python + Visual Mnemonic Ecosystem</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="px-2.5 py-1 rounded-full bg-indigo-950 text-indigo-200 border border-indigo-700 font-medium" id="header-mastered-pill">0 / 0 Mastered</span>
+        <span class="px-2.5 py-1 rounded-full bg-amber-950 text-amber-200 border border-amber-700 font-medium" id="header-errors-pill">0 Errors</span>
+      </div>
+    </div>
+    <nav class="max-w-6xl mx-auto px-4 flex gap-1 overflow-x-auto pb-2" id="main-nav">
+      <button data-tab="flashcards" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold bg-indigo-600 text-white whitespace-nowrap flex items-center gap-1.5">
+        <i data-lucide="layers" class="w-4 h-4"></i> Chunks
+      </button>
+      <button data-tab="errors" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-300 hover:bg-slate-800 whitespace-nowrap flex items-center gap-1.5">
+        <i data-lucide="shield-alert" class="w-4 h-4"></i> Error Guardrails
+      </button>
+    </nav>
+  </header>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-6">
+    <!-- TAB 1: CHUNK FLASHCARDS -->
+    <section id="tab-flashcards" class="tab-panel space-y-5">
+      <div class="bg-white p-3.5 rounded-2xl border border-slate-200 shadow-sm flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-2">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Mode:</span>
+          <button id="mode-study-btn" class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold bg-indigo-600 text-white flex items-center gap-1.5 shadow-sm transition">
+            <i data-lucide="eye" class="w-4 h-4"></i> Modo Estudio (Visual)
+          </button>
+          <button id="mode-eval-btn" class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 flex items-center gap-1.5 transition">
+            <i data-lucide="eye-off" class="w-4 h-4"></i> Modo Evaluación (Sin Imagen)
+          </button>
+        </div>
+        <p id="mode-hint" class="text-xs text-slate-500">Visual anchor visible to connect image with meaning &amp; result.</p>
+      </div>
+
+      <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 items-end">
+        <div>
+          <label class="block text-xs font-semibold text-slate-500 mb-1">Domain</label>
+          <select id="filter-domain" class="w-full text-sm rounded-lg border border-slate-300 px-3 py-2 bg-white"></select>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-500 mb-1">Source</label>
+          <select id="filter-source" class="w-full text-sm rounded-lg border border-slate-300 px-3 py-2 bg-white"></select>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-500 mb-1">Status</label>
+          <select id="filter-status" class="w-full text-sm rounded-lg border border-slate-300 px-3 py-2 bg-white">
+            <option value="all">All Chunks</option>
+            <option value="unmastered">To Practice</option>
+            <option value="mastered">Mastered</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-500 mb-1">Search</label>
+          <input id="filter-search" type="text" placeholder="Search chunk..." class="w-full text-sm rounded-lg border border-slate-300 px-3 py-2" />
+        </div>
+        <div class="flex gap-2">
+          <button id="btn-shuffle" class="flex-1 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold py-2.5 px-3 rounded-lg flex items-center justify-center gap-1.5">
+            <i data-lucide="shuffle" class="w-4 h-4"></i> Shuffle
+          </button>
+        </div>
+      </div>
+
+      <div class="max-w-3xl mx-auto space-y-4">
+        <div class="flex items-center justify-between text-xs font-semibold text-slate-500">
+          <span id="card-counter">Loading...</span>
+          <span id="card-mastery-badge" class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600">To Practice</span>
+        </div>
+
+        <div class="perspective-1000">
+          <div id="flashcard-inner" class="preserve-3d relative w-full min-h-[340px] cursor-pointer">
+            <div class="backface-hidden absolute inset-0 bg-white rounded-2xl border-2 border-slate-200 shadow-md p-5 sm:p-6 flex flex-col justify-between">
+              <div class="flex items-center justify-between gap-2">
+                <span id="card-domain" class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-md bg-indigo-50 text-indigo-700">Domain</span>
+                <span id="card-source" class="text-xs font-medium text-slate-400">Source</span>
+              </div>
+              <div class="my-auto grid grid-cols-1 sm:grid-cols-12 gap-4 items-center py-3">
+                <div id="card-visual-wrap" class="sm:col-span-5 flex justify-center">
+                  <img id="card-visual" alt="Chunk Visual" class="w-full max-w-[240px] h-44 rounded-xl border border-slate-200 shadow-sm object-cover" />
+                </div>
+                <div id="card-text-wrap" class="sm:col-span-7 text-center sm:text-left">
+                  <p class="text-xs uppercase tracking-widest text-slate-400 mb-1.5">Executive Chunk</p>
+                  <h2 id="card-english" class="text-xl sm:text-2xl font-extrabold text-slate-900 leading-snug">Loading...</h2>
+                  <p id="card-visual-cue" class="text-xs text-indigo-600 font-medium mt-2"></p>
+                </div>
+              </div>
+              <div class="flex items-center justify-between pt-3 border-t border-slate-100">
+                <button id="btn-speak-chunk" type="button" class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-slate-700">
+                  <i data-lucide="volume-2" class="w-4 h-4"></i> Listen (en-US)
+                </button>
+                <span class="text-xs text-slate-400 flex items-center gap-1"><i data-lucide="rotate-cw" class="w-3.5 h-3.5"></i> Click card to flip</span>
+              </div>
+            </div>
+
+            <div class="backface-hidden rotate-y-180 absolute inset-0 bg-slate-900 text-white rounded-2xl border-2 border-indigo-500 shadow-md p-6 flex flex-col justify-between">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-wider text-indigo-300">Spanish &amp; Executive Example</span>
+                <button id="btn-speak-example" type="button" class="inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white">
+                  <i data-lucide="volume-2" class="w-3.5 h-3.5"></i> Hear Example
+                </button>
+              </div>
+              <div class="space-y-4 my-auto">
+                <div>
+                  <p class="text-xs text-slate-400">Significado:</p>
+                  <p id="card-spanish" class="text-lg sm:text-xl font-bold text-amber-300"></p>
+                </div>
+                <div class="bg-slate-800/80 rounded-xl p-3.5 border border-slate-700">
+                  <p class="text-xs text-indigo-300 font-semibold mb-1">Personal Executive Example:</p>
+                  <p id="card-example" class="text-sm text-slate-100 italic leading-relaxed"></p>
+                </div>
+              </div>
+              <div class="text-right text-xs text-slate-400">Click card to flip back</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <button id="btn-prev" class="px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-700 text-sm font-semibold hover:bg-slate-50 flex items-center gap-1.5">
+            <i data-lucide="chevron-left" class="w-4 h-4"></i> Prev
+          </button>
+          <button id="btn-toggle-mastered" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold flex items-center gap-1.5 shadow-sm">
+            <i data-lucide="check-circle" class="w-4 h-4"></i> Mark Mastered
+          </button>
+          <button id="btn-next" class="px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-700 text-sm font-semibold hover:bg-slate-50 flex items-center gap-1.5">
+            Next <i data-lucide="chevron-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: ERROR GUARDRAILS -->
+    <section id="tab-errors" class="tab-panel hidden space-y-5">
+      <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 text-xs font-semibold">
+          <label class="inline-flex items-center gap-1.5 cursor-pointer text-slate-600">
+            <input type="checkbox" id="err-recurring-only" class="rounded border-slate-300 text-indigo-600" />
+            Recurring Fossils Only
+          </label>
+        </div>
+        <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-semibold" id="quiz-score-badge">Score: 0 / 0</span>
+      </div>
+
+      <div class="max-w-2xl mx-auto bg-white rounded-2xl border border-slate-200 shadow-md p-6 space-y-5">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-rose-600 flex items-center gap-1">
+            <i data-lucide="alert-triangle" class="w-4 h-4"></i> Spot &amp; Fix the Error
+          </span>
+          <span id="quiz-recurring-tag" class="hidden text-xs font-bold px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-700">RECURRING FOSSIL</span>
+        </div>
+        <div class="bg-rose-50 border border-rose-200 rounded-xl p-4">
+          <p class="text-xs text-rose-600 font-semibold mb-1">You Said:</p>
+          <p id="quiz-prompt-said" class="text-lg font-bold text-rose-950">"..."</p>
+        </div>
+        <div id="quiz-options" class="space-y-2.5"></div>
+        <div id="quiz-feedback" class="hidden rounded-xl p-4 text-sm"></div>
+        <div class="flex justify-end">
+          <button id="btn-next-quiz" class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-700 text-white text-sm font-semibold">Next Error</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const DOMAIN_VISUALS = {
+      "Digital Transformation": { img: "./assets/domains/data_cash.jpg", cue: "Data wave overtaking cash truck -> speed & business value" },
+      "Personal Brand": { img: "./assets/domains/data_cash.jpg", cue: "Forward momentum -> continuous growth & executive impact" },
+      "Executive Framing": { img: "./assets/domains/data_cash.jpg", cue: "Reframing technology into strategic business outcomes" },
+      "Enterprise Architecture": { img: "./assets/domains/gate_bridge.jpg", cue: "Open gate into bridge -> from gatekeeper to enabler" },
+      "Strategy Delivery": { img: "./assets/domains/compass_grid.jpg", cue: "Compass inside grid -> aligning execution with strategy" },
+      "Change Management": { img: "./assets/domains/compass_grid.jpg", cue: "Compass inside grid -> environment & workflow design" },
+      "Critical Thinking": { img: "./assets/domains/compass_grid.jpg", cue: "Compass -> navigating nuance & strategic trade-offs" },
+      "Data & BI": { img: "./assets/domains/silos_hub.jpg", cue: "Four silos merging into one hub -> Single Source of Truth" },
+      "Leadership": { img: "./assets/domains/trust_umbrella.jpg", cue: "Protective umbrella -> psychological safety & trust" },
+      "Stakeholder Management": { img: "./assets/domains/trust_umbrella.jpg", cue: "Connected nodes -> alignment & earning commitment" },
+      "Executive Presence": { img: "./assets/domains/trust_umbrella.jpg", cue: "Calm center -> leading in the eye of the storm" },
+      "Risk & Governance": { img: "./assets/domains/guardrails_shield.jpg", cue: "Shield over roadmap -> Quality Gates & risk guardrails" },
+      "AI & Governance": { img: "./assets/domains/guardrails_shield.jpg", cue: "Shield over roadmap -> human-in-the-loop oversight" },
+      "International Cooperation": { img: "./assets/domains/guardrails_shield.jpg", cue: "Shield over roadmap -> EU / IDB regulatory compliance" }
+    };
+
+    let chunks = [];
+    let errors = [];
+    let filteredChunks = [];
+    let currentIndex = 0;
+    let isStudyMode = true;
+    let masteredIds = new Set();
+    let quizPool = [];
+    let quizIndex = 0;
+    let quizScore = 0;
+    let quizTotal = 0;
+
+    try {
+      const m = localStorage.getItem('exec_eng_mastered_local');
+      if (m) masteredIds = new Set(JSON.parse(m));
+    } catch (e) {}
+
+    function speakText(text) {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const utt = new SpeechSynthesisUtterance(text);
+      utt.lang = 'en-US';
+      utt.rate = 0.92;
+      window.speechSynthesis.speak(utt);
+    }
+
+    function saveMastery() {
+      try { localStorage.setItem('exec_eng_mastered_local', JSON.stringify([...masteredIds])); } catch (e) {}
+      document.getElementById('header-mastered-pill').textContent = `${masteredIds.size} / ${chunks.length} Mastered`;
+    }
+
+    function applyFilters() {
+      const dom = document.getElementById('filter-domain').value;
+      const src = document.getElementById('filter-source').value;
+      const status = document.getElementById('filter-status').value;
+      const q = document.getElementById('filter-search').value.trim().toLowerCase();
+      filteredChunks = chunks.filter(c => {
+        if (dom !== 'All Domains' && c.d !== dom) return false;
+        if (src !== 'All Sources' && c.s !== src) return false;
+        if (status === 'mastered' && !masteredIds.has(c.id)) return false;
+        if (status === 'unmastered' && masteredIds.has(c.id)) return false;
+        if (q && !(c.en.toLowerCase().includes(q) || c.es.toLowerCase().includes(q))) return false;
+        return true;
+      });
+      currentIndex = 0;
+      renderCard();
+    }
+
+    function renderCard() {
+      const inner = document.getElementById('flashcard-inner');
+      inner.classList.remove('card-flipped');
+      const visWrap = document.getElementById('card-visual-wrap');
+      const txtWrap = document.getElementById('card-text-wrap');
+      const imgEl = document.getElementById('card-visual');
+      const cueEl = document.getElementById('card-visual-cue');
+
+      if (!filteredChunks.length) {
+        document.getElementById('card-counter').textContent = '0 of 0';
+        document.getElementById('card-english').textContent = 'No matching chunks';
+        cueEl.textContent = '';
+        return;
+      }
+      const c = filteredChunks[currentIndex];
+      const vis = DOMAIN_VISUALS[c.d] || DOMAIN_VISUALS["Strategy Delivery"];
+      document.getElementById('card-counter').textContent = `Card ${currentIndex + 1} of ${filteredChunks.length}`;
+      document.getElementById('card-domain').textContent = c.d;
+      document.getElementById('card-source').textContent = c.s;
+      document.getElementById('card-english').textContent = c.en;
+      document.getElementById('card-spanish').textContent = c.es;
+      document.getElementById('card-example').textContent = c.ex;
+
+      if (isStudyMode) {
+        visWrap.classList.remove('hidden');
+        txtWrap.className = 'sm:col-span-7 text-center sm:text-left';
+        cueEl.textContent = vis.cue;
+        imgEl.onerror = () => {
+          imgEl.onerror = null;
+          imgEl.src = vis.img;
+        };
+        imgEl.src = `./assets/chunks/${c.id}.png`;
+      } else {
+        visWrap.classList.add('hidden');
+        txtWrap.className = 'sm:col-span-12 text-center';
+        cueEl.textContent = '';
+      }
+
+      const isM = masteredIds.has(c.id);
+      document.getElementById('card-mastery-badge').textContent = isM ? 'Mastered' : 'To Practice';
+      document.getElementById('btn-toggle-mastered').textContent = isM ? 'Unmark Mastered' : 'Mark Mastered';
+    }
+
+    function buildQuizPool() {
+      const recOnly = document.getElementById('err-recurring-only').checked;
+      quizPool = recOnly ? errors.filter(e => e.rec) : [...errors];
+      quizIndex = 0;
+      renderQuiz();
+    }
+
+    function renderQuiz() {
+      if (!quizPool.length) return;
+      const item = quizPool[quizIndex % quizPool.length];
+      document.getElementById('quiz-prompt-said').textContent = `"${item.said}"`;
+      item.rec ? document.getElementById('quiz-recurring-tag').classList.remove('hidden') : document.getElementById('quiz-recurring-tag').classList.add('hidden');
+      document.getElementById('quiz-feedback').classList.add('hidden');
+      const distractors = errors.filter(e => e.id !== item.id).sort(() => 0.5 - Math.random()).slice(0, 2).map(e => e.correct);
+      const opts = [item.correct, ...distractors].sort(() => 0.5 - Math.random());
+      document.getElementById('quiz-options').innerHTML = opts.map(o => `<button data-choice="${o.replace(/"/g, '&quot;')}" class="quiz-opt-btn w-full text-left px-4 py-3 rounded-xl border border-slate-200 hover:border-indigo-400 text-sm font-medium">${o}</button>`).join('');
+    }
+
+    async function init() {
+      const res = await fetch('./data.json');
+      const data = await res.json();
+      chunks = data.chunks || [];
+      errors = data.errors || [];
+      document.getElementById('header-errors-pill').textContent = `${errors.length} Errors`;
+      document.getElementById('filter-domain').innerHTML = ['All Domains', ...new Set(chunks.map(c => c.d))].map(d => `<option value="${d}">${d}</option>`).join('');
+      document.getElementById('filter-source').innerHTML = ['All Sources', ...new Set(chunks.map(c => c.s))].map(s => `<option value="${s}">${s}</option>`).join('');
+      saveMastery();
+      applyFilters();
+      buildQuizPool();
+      if (window.lucide) lucide.createIcons();
+    }
+
+    document.getElementById('main-nav').addEventListener('click', (e) => {
+      const btn = e.target.closest('.nav-btn');
+      if (!btn) return;
+      document.querySelectorAll('.nav-btn').forEach(b => b.className = 'nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-300 hover:bg-slate-800 whitespace-nowrap flex items-center gap-1.5');
+      btn.className = 'nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold bg-indigo-600 text-white whitespace-nowrap flex items-center gap-1.5';
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById(`tab-${btn.dataset.tab}`).classList.remove('hidden');
+    });
+    document.getElementById('mode-study-btn').addEventListener('click', () => {
+      isStudyMode = true;
+      document.getElementById('mode-study-btn').className = 'px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold bg-indigo-600 text-white flex items-center gap-1.5 shadow-sm transition';
+      document.getElementById('mode-eval-btn').className = 'px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 flex items-center gap-1.5 transition';
+      renderCard();
+    });
+    document.getElementById('mode-eval-btn').addEventListener('click', () => {
+      isStudyMode = false;
+      document.getElementById('mode-eval-btn').className = 'px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold bg-amber-600 text-white flex items-center gap-1.5 shadow-sm transition';
+      document.getElementById('mode-study-btn').className = 'px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 flex items-center gap-1.5 transition';
+      renderCard();
+    });
+    document.getElementById('flashcard-inner').addEventListener('click', (e) => { if (!e.target.closest('button')) document.getElementById('flashcard-inner').classList.toggle('card-flipped'); });
+    document.getElementById('btn-speak-chunk').addEventListener('click', (e) => { e.stopPropagation(); if (filteredChunks[currentIndex]) speakText(filteredChunks[currentIndex].en); });
+    document.getElementById('btn-speak-example').addEventListener('click', (e) => { e.stopPropagation(); if (filteredChunks[currentIndex]) speakText(filteredChunks[currentIndex].ex); });
+    document.getElementById('btn-prev').addEventListener('click', () => { currentIndex = (currentIndex - 1 + filteredChunks.length) % filteredChunks.length; renderCard(); });
+    document.getElementById('btn-next').addEventListener('click', () => { currentIndex = (currentIndex + 1) % filteredChunks.length; renderCard(); });
+    document.getElementById('btn-shuffle').addEventListener('click', () => { filteredChunks.sort(() => Math.random() - 0.5); currentIndex = 0; renderCard(); });
+    document.getElementById('btn-toggle-mastered').addEventListener('click', () => {
+      const id = filteredChunks[currentIndex].id;
+      masteredIds.has(id) ? masteredIds.delete(id) : masteredIds.add(id);
+      saveMastery(); renderCard();
+    });
+    ['filter-domain', 'filter-source', 'filter-status'].forEach(id => document.getElementById(id).addEventListener('change', applyFilters));
+    document.getElementById('filter-search').addEventListener('input', applyFilters);
+    document.getElementById('err-recurring-only').addEventListener('change', buildQuizPool);
+    document.getElementById('quiz-options').addEventListener('click', (e) => {
+      const btn = e.target.closest('.quiz-opt-btn');
+      if (!btn) return;
+      const item = quizPool[quizIndex % quizPool.length];
+      quizTotal++;
+      const fb = document.getElementById('quiz-feedback');
+      if (btn.dataset.choice === item.correct) {
+        quizScore++;
+        fb.className = 'rounded-xl p-4 text-sm bg-emerald-50 border border-emerald-200 text-emerald-900';
+        fb.innerHTML = `<strong>Correct!</strong> Rule: ${item.rule}`;
+        speakText(item.correct);
+      } else {
+        fb.className = 'rounded-xl p-4 text-sm bg-rose-50 border border-rose-200 text-rose-900';
+        fb.innerHTML = `<strong>Not quite.</strong> Say <strong>"${item.correct}"</strong>. Rule: ${item.rule}`;
+      }
+      fb.classList.remove('hidden');
+      document.getElementById('quiz-score-badge').textContent = `Score: ${quizScore} / ${quizTotal}`;
+    });
+    document.getElementById('btn-next-quiz').addEventListener('click', () => { quizIndex++; renderQuiz(); });
+
+    init();
+  </script>
+</body>
+</html>
