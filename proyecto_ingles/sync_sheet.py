@@ -1,9 +1,12 @@
 """
-Optional helper to sync your Google Sheet (Chunk Bank & Error Table) into local data.json.
-Publish each tab as CSV (File -> Share -> Publish to web -> CSV) or export CSVs locally.
+Syncs your Google Sheet tabs (Chunk Bank, Error Table, Phrasal Verbs & Idioms, Connectors & Discourse)
+automatically into local data.json.
 
-Usage:
-  python sync_sheet.py --chunks-csv chunk_bank.csv --errors-csv error_table.csv
+Option 1 (Automatic URLs): Save your published CSV URLs once in sheet_config.json, then just run:
+  python sync_sheet.py
+
+Option 2 (CLI flags):
+  python sync_sheet.py --chunks-csv URL1 --errors-csv URL2 --phrasals-csv URL3 --connectors-csv URL4
 """
 
 import argparse
@@ -12,50 +15,91 @@ from pathlib import Path
 import pandas as pd
 
 DATA_FILE = Path("data.json")
+CONFIG_FILE = Path("sheet_config.json")
+
+
+def load_config() -> dict:
+    if CONFIG_FILE.exists():
+        return json.loads(CONFIG_FILE.read_text(encoding="utf-8"))
+    return {}
 
 
 def main():
+    cfg = load_config()
     parser = argparse.ArgumentParser(description="Sync Google Sheet CSVs into data.json")
-    parser.add_argument("--chunks-csv", required=True, help="Path or published URL to Chunk Bank CSV")
-    parser.add_argument("--errors-csv", help="Optional path or published URL to Error Table CSV")
+    parser.add_argument("--chunks-csv", default=cfg.get("chunks_csv"))
+    parser.add_argument("--errors-csv", default=cfg.get("errors_csv"))
+    parser.add_argument("--phrasals-csv", default=cfg.get("phrasals_csv"))
+    parser.add_argument("--connectors-csv", default=cfg.get("connectors_csv"))
     args = parser.parse_args()
 
-    existing = json.loads(DATA_FILE.read_text(encoding="utf-8")) if DATA_FILE.exists() else {"chunks": [], "errors": []}
+    existing = json.loads(DATA_FILE.read_text(encoding="utf-8")) if DATA_FILE.exists() else {
+        "chunks": [], "errors": [], "phrasals": [], "connectors": []
+    }
 
-    df_c = pd.read_csv(args.chunks_csv).fillna("")
-    chunks = []
-    for idx, row in df_c.iterrows():
-        en = str(row.get("English Chunk", "")).strip()
-        if not en:
-            continue
-        chunks.append({
-            "id": idx + 1,
-            "d": str(row.get("Domain", "Executive Framing")).strip(),
-            "s": str(row.get("Source", "Sheet")).strip(),
-            "en": en,
-            "es": str(row.get("Spanish Translation", "")).strip(),
-            "ex": str(row.get("Personal Executive Example", "")).strip(),
-        })
-    existing["chunks"] = chunks
+    if args.chunks_csv:
+        df = pd.read_csv(args.chunks_csv).fillna("")
+        existing["chunks"] = [
+            {
+                "id": i + 1,
+                "d": str(r.get("Domain", "Executive Framing")).strip(),
+                "s": str(r.get("Source", "Sheet")).strip(),
+                "en": str(r.get("English Chunk", "")).strip(),
+                "es": str(r.get("Spanish Translation", "")).strip(),
+                "ex": str(r.get("Personal Executive Example", "")).strip(),
+            }
+            for i, r in df.iterrows() if str(r.get("English Chunk", "")).strip()
+        ]
 
     if args.errors_csv:
-        df_e = pd.read_csv(args.errors_csv).fillna("")
-        errors = []
-        for idx, row in df_e.iterrows():
-            said = str(row.get("You Said", "")).strip()
-            if not said or str(row.get("#", "")).strip().lower() == "total":
-                continue
-            errors.append({
-                "id": idx + 1,
-                "said": said,
-                "correct": str(row.get("Correct", "")).strip(),
-                "rule": str(row.get("Rule", "")).strip(),
-                "rec": "yes" in str(row.get("Recurrent", "")).lower(),
-            })
-        existing["errors"] = errors
+        df = pd.read_csv(args.errors_csv).fillna("")
+        existing["errors"] = [
+            {
+                "id": i + 1,
+                "said": str(r.get("You Said", "")).strip(),
+                "correct": str(r.get("Correct", "")).strip(),
+                "rule": str(r.get("Rule", "")).strip(),
+                "rec": "yes" in str(r.get("Recurrent", "")).lower(),
+            }
+            for i, r in df.iterrows()
+            if str(r.get("You Said", "")).strip() and str(r.get("#", "")).strip().lower() != "total"
+        ]
+
+    if args.phrasals_csv:
+        df = pd.read_csv(args.phrasals_csv).fillna("")
+        existing["phrasals"] = [
+            {
+                "expr": str(r.get("Expression", "")).strip(),
+                "cat": str(r.get("Category", "")).strip(),
+                "es": str(r.get("Spanish Translation", "")).strip(),
+                "reg": str(r.get("Register", "")).strip(),
+                "ex": str(r.get("Executive Example", "")).strip(),
+                "src": str(r.get("Video Source", "")).strip(),
+            }
+            for _, r in df.iterrows() if str(r.get("Expression", "")).strip()
+        ]
+
+    if args.connectors_csv:
+        df = pd.read_csv(args.connectors_csv).fillna("")
+        existing["connectors"] = [
+            {
+                "conn": str(r.get("Connector", "")).strip(),
+                "fn": str(r.get("Function", "")).strip(),
+                "es": str(r.get("Spanish Translation", "")).strip(),
+                "use": str(r.get("Interview Usage", "")).strip(),
+                "ex": str(r.get("Example Sentence", "")).strip(),
+                "src": str(r.get("Video Source", "")).strip(),
+            }
+            for _, r in df.iterrows() if str(r.get("Connector", "")).strip()
+        ]
 
     DATA_FILE.write_text(json.dumps(existing, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(f"Synced {len(existing['chunks'])} chunks and {len(existing['errors'])} errors into data.json.")
+    print(
+        f"Synced: {len(existing.get('chunks', []))} chunks, "
+        f"{len(existing.get('errors', []))} errors, "
+        f"{len(existing.get('phrasals', []))} phrasals, "
+        f"{len(existing.get('connectors', []))} connectors."
+    )
 
 
 if __name__ == "__main__":

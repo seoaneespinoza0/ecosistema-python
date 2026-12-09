@@ -398,7 +398,7 @@
       "s": "Gemini Acordeón",
       "en": "build organizational capability",
       "es": "construir capacidad organizacional",
-      "ex": "True digital maturity means we build organizational capability to adapt repeatedly, not just ship one project."
+      "ex": "True digital maturity means we build organizational capability to adapt repeatedly not just ship one project."
     },
     {
       "id": 51,
@@ -444,44 +444,12 @@
       "id": 56,
       "d": "Strategy Delivery",
       "s": "Simon Sinek (Dec 6)",
-      "en": "ownership of outcomes",
-      "es": "responsabilidad sobre los resultados",
+      "en": "focus on outcomes not outputs",
+      "es": "enfocarse en resultados de negocio y no solo entregables",
       "ex": "As a leader I shift teams from ownership of tasks to ownership of outcomes."
     },
     {
       "id": 57,
-      "d": "Risk & Governance",
-      "s": "Simon Sinek (Dec 6)",
-      "en": "cut corners",
-      "es": "tomar atajos / bajar la calidad",
-      "ex": "We refused to cut corners on data governance even under tight release deadlines."
-    },
-    {
-      "id": 58,
-      "d": "Leadership",
-      "s": "Simon Sinek (Dec 6)",
-      "en": "pass blame",
-      "es": "echar la culpa a otros",
-      "ex": "When a migration stalled I took accountability rather than letting teams pass blame."
-    },
-    {
-      "id": 59,
-      "d": "Stakeholder Management",
-      "s": "Simon Sinek (Dec 6)",
-      "en": "chain reaction of trust",
-      "es": "reacción en cadena de confianza",
-      "ex": "Once Finance saw clean KPIs it triggered a chain reaction of trust across business units."
-    },
-    {
-      "id": 60,
-      "d": "Enterprise Architecture",
-      "s": "Simon Sinek (Dec 6)",
-      "en": "connect the dots",
-      "es": "conectar los puntos / ver el panorama completo",
-      "ex": "My role as an architect is to connect the dots between daily IT execution and corporate strategy."
-    },
-    {
-      "id": 61,
       "d": "Executive Presence",
       "s": "Peter Sage TEDx (Dec 7)",
       "en": "break through the glass ceiling",
@@ -489,7 +457,7 @@
       "ex": "Upgrading to C2 English helps me break through the glass ceiling for global EA roles."
     },
     {
-      "id": 62,
+      "id": 58,
       "d": "Critical Thinking",
       "s": "Peter Sage TEDx (Dec 7)",
       "en": "dynamic tension between X and Y",
@@ -497,7 +465,7 @@
       "ex": "Leaders must manage the dynamic tension between operational comfort and strategic growth."
     },
     {
-      "id": 63,
+      "id": 59,
       "d": "Leadership",
       "s": "Peter Sage TEDx (Dec 7)",
       "en": "creatures of habit",
@@ -505,7 +473,7 @@
       "ex": "Organizations are creatures of habit so change management must redesign daily workflows."
     },
     {
-      "id": 64,
+      "id": 60,
       "d": "Change Management",
       "s": "Peter Sage TEDx (Dec 7)",
       "en": "environment trumps will",
@@ -513,7 +481,7 @@
       "ex": "Environment trumps will—that is why governance guardrails matter more than good intentions."
     },
     {
-      "id": 65,
+      "id": 61,
       "d": "Executive Presence",
       "s": "Peter Sage TEDx (Dec 7)",
       "en": "retain your center in chaos",
@@ -521,12 +489,44 @@
       "ex": "During critical production cutovers an architect must retain their center when everything breaks down."
     },
     {
-      "id": 66,
+      "id": 62,
       "d": "Leadership",
       "s": "Peter Sage TEDx (Dec 7)",
       "en": "be the example and the invitation",
       "es": "ser el ejemplo y la invitación",
       "ex": "Real transformation happens when leadership becomes the example and the invitation not an imposition."
+    },
+    {
+      "id": 63,
+      "d": "Risk & Governance",
+      "s": "Simon Sinek (Dec 6)",
+      "en": "cut corners",
+      "es": "tomar atajos / bajar la calidad",
+      "ex": "We refused to cut corners on data governance even under tight release deadlines."
+    },
+    {
+      "id": 64,
+      "d": "Leadership",
+      "s": "Simon Sinek (Dec 6)",
+      "en": "pass blame",
+      "es": "echar la culpa a otros",
+      "ex": "When a migration stalled I took accountability rather than letting teams pass blame."
+    },
+    {
+      "id": 65,
+      "d": "Stakeholder Management",
+      "s": "Simon Sinek (Dec 6)",
+      "en": "chain reaction of trust",
+      "es": "reacción en cadena de confianza",
+      "ex": "Once Finance saw clean KPIs it triggered a chain reaction of trust across business units."
+    },
+    {
+      "id": 66,
+      "d": "Enterprise Architecture",
+      "s": "Simon Sinek (Dec 6)",
+      "en": "connect the dots",
+      "es": "conectar los puntos / ver el panorama completo",
+      "ex": "My role as an architect is to connect the dots between daily IT execution and corporate strategy."
     },
     {
       "id": 67,
@@ -607,6 +607,182 @@
       "en": "accelerate overall throughput",
       "es": "acelerar el flujo / rendimiento general",
       "ex": "Eliminating early requirement bottlenecks accelerated overall project throughput."
+    },
+    {
+      "id": 77,
+      "d": "Digital Transformation",
+      "s": "CXOTalk #768 (Dec 8)",
+      "en": "total rewiring of the organization",
+      "es": "reconfiguración total de la organización",
+      "ex": "AI transformation isn't an IT add-on—it requires a total rewiring of the organization."
+    },
+    {
+      "id": 78,
+      "d": "Strategy Delivery",
+      "s": "CXOTalk #768 (Dec 8)",
+      "en": "woven throughout the fabric of",
+      "es": "entretejido en la estructura de",
+      "ex": "Data and algorithms are no longer isolated tools; they are woven throughout the fabric of the enterprise."
+    },
+    {
+      "id": 79,
+      "d": "Enterprise Architecture",
+      "s": "CXOTalk #768 (Dec 8)",
+      "en": "de-silofy traditional structures",
+      "es": "eliminar los silos tradicionales",
+      "ex": "To become data-driven we had to de-silofy our traditional functional divisions."
+    },
+    {
+      "id": 80,
+      "d": "Strategy Delivery",
+      "s": "CXOTalk #768 (Dec 8)",
+      "en": "create value vs capture value",
+      "es": "crear valor frente a capturar valor",
+      "ex": "We redesigned both how we create value for clients and how we capture value digitally."
+    },
+    {
+      "id": 81,
+      "d": "Strategy Delivery",
+      "s": "CXOTalk #768 (Dec 8)",
+      "en": "marginal cost of serving",
+      "es": "costo marginal de atender",
+      "ex": "Digital operating models slash the marginal cost of serving each additional customer."
+    },
+    {
+      "id": 82,
+      "d": "Change Management",
+      "s": "CXOTalk #768 (Dec 8)",
+      "en": "change the hearts and minds",
+      "es": "cambiar corazones y mentes (motivación y capacitación)",
+      "ex": "Lasting adoption requires changing both hearts through relevance and minds through training."
+    },
+    {
+      "id": 83,
+      "d": "Strategy Delivery",
+      "s": "CXOTalk #768 (Dec 8)",
+      "en": "dead zombie projects",
+      "es": "proyectos zombi sin escalar",
+      "ex": "Many POCs succeed in isolation but turn into dead zombie projects without a scaling plan."
+    },
+    {
+      "id": 84,
+      "d": "Strategy Delivery",
+      "s": "CXOTalk #768 (Dec 8)",
+      "en": "sequence projects strategically",
+      "es": "secuenciar proyectos estratégicamente",
+      "ex": "Rather than prioritizing arbitrarily we sequence initiatives to match corporate strategy."
+    },
+    {
+      "id": 85,
+      "d": "AI & Governance",
+      "s": "CXOTalk #768 (Dec 8)",
+      "en": "address bias upfront (pre-design)",
+      "es": "abordar el sesgo desde el diseño previo",
+      "ex": "Fairness and security must be built into the design phase rather than fixed ex-post."
+    },
+    {
+      "id": 86,
+      "d": "Leadership",
+      "s": "CXOTalk #768 (Dec 8)",
+      "en": "learning mandate",
+      "es": "mandato de aprendizaje",
+      "ex": "There is a learning mandate for executives to understand data science just like accounting."
+    },
+    {
+      "id": 87,
+      "d": "Leadership",
+      "s": "CXOTalk #768 (Dec 8)",
+      "en": "shirk on learning",
+      "es": "eludir el aprendizaje",
+      "ex": "Leaders who shirk on learning technology risk making their companies obsolete."
+    },
+    {
+      "id": 88,
+      "d": "Enterprise Architecture",
+      "s": "CXOTalk #768 (Dec 8)",
+      "en": "top-down alignment and bottom-up use cases",
+      "es": "alineación desde arriba y casos de uso desde abajo",
+      "ex": "Effective transformation pairs top-down C-suite buy-in with bottom-up POCs designed to scale."
+    },
+    {
+      "id": 89,
+      "d": "Executive Presence",
+      "s": "Jessica Chen (Dec 9)",
+      "en": "command their attention",
+      "es": "captar y mantener su atención",
+      "ex": "In board meetings I structure my opening to command their attention in the first 30 seconds."
+    },
+    {
+      "id": 90,
+      "d": "Stakeholder Management",
+      "s": "Jessica Chen (Dec 9)",
+      "en": "the curse of knowledge",
+      "es": "la maldición del conocimiento",
+      "ex": "As architects we must avoid the curse of knowledge when explaining APIs to non-technical directors."
+    },
+    {
+      "id": 91,
+      "d": "Executive Framing",
+      "s": "Jessica Chen (Dec 9)",
+      "en": "simplify your points",
+      "es": "simplificar tus argumentos",
+      "ex": "Before presenting to the Board I simplify my points around business impact and ROI."
+    },
+    {
+      "id": 92,
+      "d": "Stakeholder Management",
+      "s": "Jessica Chen (Dec 9)",
+      "en": "resonate and connect",
+      "es": "resonar y conectar",
+      "ex": "Technical metrics alone rarely resonate and connect unless you link them to revenue or risk."
+    },
+    {
+      "id": 93,
+      "d": "Executive Presence",
+      "s": "Jessica Chen (Dec 9)",
+      "en": "executive presence and gravitas",
+      "es": "presencia ejecutiva y autoridad",
+      "ex": "Modulating my pace and tone builds executive presence and gravitas during tough Q&A."
+    },
+    {
+      "id": 94,
+      "d": "Personal Brand",
+      "s": "Jessica Chen (Dec 9)",
+      "en": "deliberate practice",
+      "es": "práctica deliberada",
+      "ex": "Improving my C2 interview fluency requires deliberate practice with targeted feedback every day."
+    },
+    {
+      "id": 95,
+      "d": "Stakeholder Management",
+      "s": "Jessica Chen (Dec 9)",
+      "en": "stay top of mind",
+      "es": "mantenerse presente / en el radar",
+      "ex": "Sharing concise weekly progress updates helps transformation leaders stay top of mind with sponsors."
+    },
+    {
+      "id": 96,
+      "d": "Personal Brand",
+      "s": "Jessica Chen (Dec 9)",
+      "en": "visibility is strategy, not vanity",
+      "es": "la visibilidad es estrategia, no vanidad",
+      "ex": "Communicating team wins to leadership is smart strategy, not vanity."
+    },
+    {
+      "id": 97,
+      "d": "Leadership",
+      "s": "Jessica Chen (Dec 9)",
+      "en": "what you stand for",
+      "es": "lo que representas / tus principios",
+      "ex": "Clear executive communication makes it unmistakable what you stand for as a leader."
+    },
+    {
+      "id": 98,
+      "d": "Change Management",
+      "s": "Jessica Chen (Dec 9)",
+      "en": "put others at the center",
+      "es": "poner a los demás en el centro",
+      "ex": "To drive adoption I put business owners at the center of every architecture decision."
     }
   ],
   "errors": [
@@ -614,55 +790,55 @@
       "id": 1,
       "said": "I gonna continue",
       "correct": "I'll move on to",
-      "rule": "'gonna' is too informal for executive interviews",
+      "rule": "\"gonna\" is too informal for interviews",
       "rec": false
     },
     {
       "id": 2,
       "said": "In that point of me",
       "correct": "From my point of view",
-      "rule": "Never use 'in that point of' (use 'From my point of view' or 'In my view')",
+      "rule": "Never use \"in that point of\"",
       "rec": true
     },
     {
       "id": 3,
       "said": "close to retired",
       "correct": "close to retirement",
-      "rule": "'close to' + noun; past: 'he was close'",
+      "rule": "\"close to\" + noun; past: \"he was close\"",
       "rec": false
     },
     {
       "id": 4,
       "said": "how he obtained in the past",
       "correct": "the way he always had",
-      "rule": "'the way' + past perfect ('had obtained')",
+      "rule": "\"the way\" + past perfect (\"had obtained\")",
       "rec": false
     },
     {
       "id": 5,
       "said": "data integrate knowledge and data obtain",
       "correct": "turn data into business knowledge",
-      "rule": "Use chunk 'turn X into Y'",
+      "rule": "Use chunk \"turn X into Y\"",
       "rec": false
     },
     {
       "id": 6,
       "said": "remove the constraints and obstacle of a constraints",
       "correct": "remove the constraints and obstacles",
-      "rule": "Avoid repeating noun; keep consistent plural",
+      "rule": "Avoid repeating noun; consistent plural",
       "rec": false
     },
     {
       "id": 7,
       "said": "I work as electronic engineer for twenty years",
       "correct": "I've worked as an electronics engineer for twenty years",
-      "rule": "Duration up to present = present perfect; article 'an'",
+      "rule": "Duration up to present = present perfect; article \"an\"",
       "rec": false
     },
     {
       "id": 8,
       "said": "Recently I work in...",
-      "correct": "Most recently, I worked / I led",
+      "correct": "Most recently I worked / I led",
       "rule": "Closed past period = simple past",
       "rec": false
     },
@@ -677,82 +853,82 @@
       "id": 10,
       "said": "led me enter director with",
       "correct": "led me to engage directly with",
-      "rule": "'lead someone to + verb'; 'directly' != 'director'",
+      "rule": "\"lead someone to + verb\"; \"directly\" != \"director\"",
       "rec": false
     },
     {
       "id": 11,
       "said": "I produce a line in priorities",
       "correct": "I set a clear line of priorities",
-      "rule": "Collocation: 'set priorities' + 'line of'",
+      "rule": "Collocation: \"set priorities\" + \"line of\"",
       "rec": false
     },
     {
       "id": 12,
       "said": "interact all the value chain",
       "correct": "work across the entire value chain",
-      "rule": "Use 'across' for full chains/processes; 'interact with'",
+      "rule": "Use \"across\" for full chains/processes; \"interact with\"",
       "rec": false
     },
     {
       "id": 13,
       "said": "implicate all the organization",
       "correct": "involve the whole organization",
-      "rule": "False friend: 'implicate' means incriminate",
+      "rule": "False friend: \"implicate\" = incriminate",
       "rec": false
     },
     {
       "id": 14,
       "said": "appreciated for the company",
       "correct": "appreciated by the company",
-      "rule": "Passive agent uses 'by'",
+      "rule": "Passive agent uses \"by\"",
       "rec": false
     },
     {
       "id": 15,
       "said": "sources of data separated",
       "correct": "siloed data sources",
-      "rule": "Executive/CTO term is 'siloed data sources'",
+      "rule": "Executive/CTO term is \"siloed data sources\"",
       "rec": false
     },
     {
       "id": 16,
       "said": "the latter lake",
       "correct": "the data lake",
-      "rule": "Fixed term: 'data lake'",
+      "rule": "Fixed term: \"data lake\" (or \"central data repository\")",
       "rec": false
     },
     {
       "id": 17,
       "said": "protagonism to the business owner",
       "correct": "ownership back to the business",
-      "rule": "False friend from 'protagonismo'; use 'ownership'",
-      "rec": true
+      "rule": "False friend from \"protagonismo\"; use \"ownership\"",
+      "rec": false
     },
     {
       "id": 18,
       "said": "a electronic engineer",
-      "correct": "an electronics engineer",
-      "rule": "Use 'an' before vowel sounds",
+      "correct": "an electronic engineer",
+      "rule": "Use \"an\" before vowel sounds",
       "rec": true
     },
     {
       "id": 19,
       "said": "in some point",
       "correct": "at some point",
-      "rule": "Fixed preposition: 'at some point'",
+      "rule": "Fixed preposition: \"at some point\"",
       "rec": false
     },
     {
       "id": 20,
       "said": "started to know the impact",
       "correct": "saw the impact firsthand",
-      "rule": "'know' != understand impact; use 'saw firsthand'",
+      "rule": "\"know\" != understand impact; use \"saw firsthand\"",
       "rec": false
     },
     {
       "id": 21,
-      "said": "give me the opportunity (in past)",
+      "said": "give me the opportunity",
       "correct": "gave me the opportunity",
       "rule": "Past tense subject agreement",
       "rec": false
@@ -761,28 +937,28 @@
       "id": 22,
       "said": "digitalization",
       "correct": "digital transformation",
-      "rule": "Use target industry term 'digital transformation'",
+      "rule": "Use target industry term \"digital transformation\"",
       "rec": false
     },
     {
       "id": 23,
       "said": "the dropout for the operation",
       "correct": "the output of operations",
-      "rule": "Vocabulary: 'output' != 'dropout'",
+      "rule": "Vocabulary: \"output\" != \"dropout\"",
       "rec": false
     },
     {
       "id": 24,
       "said": "I notice myself lead",
       "correct": "I see myself leading",
-      "rule": "Perception verb 'see myself' + gerund",
+      "rule": "Perception verb \"see myself\" + gerund",
       "rec": false
     },
     {
       "id": 25,
       "said": "strategy forecast",
       "correct": "strategic foresight",
-      "rule": "Fixed strategic collocation: 'strategic foresight'",
+      "rule": "Fixed strategic collocation: \"strategic foresight\"",
       "rec": false
     },
     {
@@ -796,14 +972,14 @@
       "id": 27,
       "said": "data government",
       "correct": "data governance",
-      "rule": "Lexical error: 'governance' not 'government'",
+      "rule": "Lexical error: \"governance\" not \"government\"",
       "rec": false
     },
     {
       "id": 28,
       "said": "as a Python",
       "correct": "using Python / via Python scripts",
-      "rule": "Preposition/grammar: use 'using Python'",
+      "rule": "Preposition/grammar: use \"using Python\"",
       "rec": false
     },
     {
@@ -831,14 +1007,14 @@
       "id": 32,
       "said": "duty (for role/focus)",
       "correct": "responsibility / accountability / role",
-      "rule": "'Duty' sounds military/bureaucratic in corporate English",
+      "rule": "\"Duty\" sounds military/bureaucratic in corporate English",
       "rec": false
     },
     {
       "id": 33,
       "said": "trainee (for training)",
       "correct": "training sessions / workshops",
-      "rule": "'Trainee' is the person receiving training, not the session",
+      "rule": "\"Trainee\" is the person receiving training not the session",
       "rec": false
     },
     {
@@ -859,57 +1035,621 @@
       "id": 36,
       "said": "they doesn't be / don't be confidence",
       "correct": "they weren't confident",
-      "rule": "Never use doesn't/don't with 'be'; use weren't + adjective",
+      "rule": "Never use doesn't/don't with \"be\"; use weren't + adjective",
       "rec": false
     },
     {
       "id": 37,
       "said": "his demand / her results (for a team)",
       "correct": "their demands / their results",
-      "rule": "Teams are plural in English; always use 'their', not his/her",
+      "rule": "Teams are plural in English; always use \"their\" not his/her",
       "rec": true
     },
     {
       "id": 38,
       "said": "very scary about",
       "correct": "very scared / anxious about",
-      "rule": "'Scary' causes fear; 'scared' is how a person feels",
+      "rule": "\"Scary\" causes fear; \"scared\" is how a person feels",
       "rec": false
     },
     {
       "id": 39,
       "said": "when both team get fused",
       "correct": "when both teams merged",
-      "rule": "Teams 'merge' (not get fused)",
+      "rule": "Teams \"merge\" (not get fused)",
       "rec": false
     },
     {
       "id": 40,
       "said": "before of me",
       "correct": "before me",
-      "rule": "Never add 'of' after 'before'",
+      "rule": "Never add \"of\" after \"before\"",
       "rec": false
     },
     {
       "id": 41,
       "said": "they win a visibility",
       "correct": "they gained visibility",
-      "rule": "Collocation is 'gain visibility' (uncountable; no 'a')",
+      "rule": "Collocation is \"gain visibility\" (uncountable; no \"a\")",
       "rec": false
     },
     {
       "id": 42,
       "said": "They has the quality to",
       "correct": "They had the capability to",
-      "rule": "Subject-verb agreement: 'they' takes have/had, never has",
+      "rule": "Subject-verb agreement: \"they\" takes have/had never has",
       "rec": false
     },
     {
       "id": 43,
       "said": "improvement was to confidence",
-      "correct": "the biggest shift was in confidence",
-      "rule": "Preposition: shift or boost 'in' confidence",
+      "correct": "biggest shift was in confidence",
+      "rule": "Preposition: shift or boost \"in\" confidence",
       "rec": false
+    }
+  ],
+  "phrasals": [
+    {
+      "expr": "along the way",
+      "cat": "Idiomatic Phrase",
+      "es": "en el camino / durante el proceso",
+      "reg": "Conversational-Exec",
+      "ex": "We built organizational capability along the way rather than waiting for year four.",
+      "src": "CXOTalk #768"
+    },
+    {
+      "expr": "take advantage of",
+      "cat": "Phrasal / Collocation",
+      "es": "aprovechar",
+      "reg": "Executive",
+      "ex": "We took advantage of real-time tracking to unlock faster banking decisions.",
+      "src": "CXOTalk #768"
+    },
+    {
+      "expr": "digital footprint",
+      "cat": "Noun Phrase / Idiom",
+      "es": "huella digital de datos",
+      "reg": "Executive",
+      "ex": "We leveraged the company's digital footprint across operations and suppliers.",
+      "src": "CXOTalk #768"
+    },
+    {
+      "expr": "breakthrough",
+      "cat": "Noun / Idiom",
+      "es": "avance decisivo / hito",
+      "reg": "Executive",
+      "ex": "Our first breakthrough was aligning the President and Finance around shared KPIs.",
+      "src": "CXOTalk #768"
+    },
+    {
+      "expr": "take over",
+      "cat": "Phrasal Verb",
+      "es": "asumir el control / encargarse",
+      "reg": "Conversational-Exec",
+      "ex": "Once the customer is acquired automated algorithms take over the workflow.",
+      "src": "CXOTalk #768"
+    },
+    {
+      "expr": "put away",
+      "cat": "Phrasal Verb",
+      "es": "dejar de lado / archivar",
+      "reg": "Conversational",
+      "ex": "We cannot treat IT as a factory we build once and put away.",
+      "src": "CXOTalk #768"
+    },
+    {
+      "expr": "get / drive buy-in",
+      "cat": "Idiomatic Collocation",
+      "es": "conseguir apoyo / compromiso",
+      "reg": "Executive",
+      "ex": "You don't just ask for buy-in—you have to drive buy-in with clear value.",
+      "src": "CXOTalk #768"
+    },
+    {
+      "expr": "come along with us",
+      "cat": "Phrasal Verb",
+      "es": "sumarse / acompañarnos en el cambio",
+      "reg": "Conversational-Exec",
+      "ex": "As transformation leaders we must teach teams so they come along with us.",
+      "src": "CXOTalk #768"
+    },
+    {
+      "expr": "blew my mind",
+      "cat": "Idiom",
+      "es": "me sorprendió enormemente",
+      "reg": "Informal-Conversational",
+      "ex": "The speed of personalized content generation at zero marginal cost blew my mind.",
+      "src": "CXOTalk #768"
+    },
+    {
+      "expr": "go towards",
+      "cat": "Phrasal Verb",
+      "es": "avanzar hacia / destinarse a",
+      "reg": "Executive",
+      "ex": "C-suite declarations define the direction we need to go towards.",
+      "src": "CXOTalk #768"
+    },
+    {
+      "expr": "point out",
+      "cat": "Phrasal Verb",
+      "es": "señalar / destacar",
+      "reg": "Executive",
+      "ex": "Jose pointed out that data security is critical for AI pipelines.",
+      "src": "CXOTalk #768"
+    },
+    {
+      "expr": "be greenfield",
+      "cat": "Industry Idiom",
+      "es": "empezar desde cero (sin legado)",
+      "reg": "Executive-Tech",
+      "ex": "Established companies don't have the luxury to be greenfield; we must transform in flight.",
+      "src": "CXOTalk #768"
+    },
+    {
+      "expr": "cut across",
+      "cat": "Phrasal Verb",
+      "es": "atravesar transversalmente",
+      "reg": "Executive",
+      "ex": "Data needs to cut across the entire enterprise rather than staying in silos.",
+      "src": "CXOTalk #768"
+    },
+    {
+      "expr": "spill over into",
+      "cat": "Phrasal Verb",
+      "es": "extenderse / derramarse hacia",
+      "reg": "Executive",
+      "ex": "AI advances from tech giants quickly spilled over into the rest of the economy.",
+      "src": "CXOTalk #768"
+    },
+    {
+      "expr": "beat out",
+      "cat": "Phrasal Verb",
+      "es": "superar a un competidor",
+      "reg": "Conversational-Exec",
+      "ex": "Disney+ built digital capabilities step by step to beat out Netflix.",
+      "src": "CXOTalk #768"
+    },
+    {
+      "expr": "show up",
+      "cat": "Phrasal Verb",
+      "es": "presentarse / demostrar presencia",
+      "reg": "Leadership",
+      "ex": "Leadership is defined by how you show up when things get uncertain.",
+      "src": "Simon Sinek (Dec 6)"
+    },
+    {
+      "expr": "step up / step forward",
+      "cat": "Phrasal Verb",
+      "es": "dar un paso al frente / asumir rol",
+      "reg": "Executive",
+      "ex": "Leaders step forward because they see ownership as a responsibility.",
+      "src": "Simon Sinek (Dec 6)"
+    },
+    {
+      "expr": "drill down on",
+      "cat": "Phrasal Verb",
+      "es": "profundizar / analizar al detalle",
+      "reg": "Executive-Tech",
+      "ex": "When we drill down on the root cause we find habits rather than lack of tools.",
+      "src": "Peter Sage TEDx (Dec 7)"
+    },
+    {
+      "expr": "turn around",
+      "cat": "Phrasal Verb",
+      "es": "revertir / darle la vuelta",
+      "reg": "Executive",
+      "ex": "By automating data cleansing we turned around unreliable reporting in weeks.",
+      "src": "Peter Sage TEDx (Dec 7)"
+    },
+    {
+      "expr": "pay off",
+      "cat": "Phrasal Verb",
+      "es": "dar frutos / valer la pena",
+      "reg": "Executive",
+      "ex": "Going slow at the beginning to align leaders paid off in faster execution.",
+      "src": "Speaking Gym 2"
+    },
+    {
+      "expr": "grapple with",
+      "cat": "Phrasal Verb",
+      "es": "lidiar con / enfrentar un reto complejo",
+      "reg": "Executive",
+      "ex": "Leaders are grappling with how to translate bold choices into sustained performance.",
+      "src": "McKinsey (Strategy)"
+    },
+    {
+      "expr": "act on",
+      "cat": "Phrasal Verb",
+      "es": "actuar en consecuencia / ejecutar",
+      "reg": "Executive",
+      "ex": "To act on a strategy leaders need conviction and clear priorities.",
+      "src": "McKinsey (Strategy)"
+    },
+    {
+      "expr": "hold on to",
+      "cat": "Phrasal Verb",
+      "es": "aferrarse a",
+      "reg": "Conversational-Exec",
+      "ex": "Don't hold on to what worked in the past when competitive dynamics shift.",
+      "src": "McKinsey (Strategy)"
+    },
+    {
+      "expr": "hang together",
+      "cat": "Phrasal Verb",
+      "es": "encajar / tener coherencia",
+      "reg": "Executive",
+      "ex": "Strategic choices and initiatives must hang together as a coherent portfolio.",
+      "src": "McKinsey (Strategy)"
+    },
+    {
+      "expr": "cut off at the knees",
+      "cat": "Idiom",
+      "es": "frenar de raíz / sabotear desde la base",
+      "reg": "Conversational-Exec",
+      "ex": "Anchoring to last year's budget can cut mobilization off at the knees.",
+      "src": "McKinsey (Strategy)"
+    },
+    {
+      "expr": "lean into",
+      "cat": "Phrasal Verb",
+      "es": "abrazar / apostar decididamente por",
+      "reg": "Executive",
+      "ex": "Leaders must lean into uncertainty rather than avoiding hard trade-offs.",
+      "src": "McKinsey (Strategy)"
+    },
+    {
+      "expr": "see through",
+      "cat": "Phrasal Verb",
+      "es": "llevar a término / completar",
+      "reg": "Executive",
+      "ex": "Strategy is saying no to thousands of things to see through the few that matter.",
+      "src": "McKinsey (Strategy)"
+    },
+    {
+      "expr": "up for grabs",
+      "cat": "Idiom",
+      "es": "en disputa / abierto al cambio",
+      "reg": "Conversational-Exec",
+      "ex": "In volatile markets almost everything is up for grabs.",
+      "src": "HBR IdeaCast (Brené Brown)"
+    },
+    {
+      "expr": "skill up",
+      "cat": "Phrasal Verb",
+      "es": "capacitar / subir el nivel de habilidades",
+      "reg": "Executive",
+      "ex": "Teams fail on AI when they don't skill up their people alongside strategy.",
+      "src": "HBR IdeaCast (Brené Brown)"
+    },
+    {
+      "expr": "peel off (armor)",
+      "cat": "Phrasal Verb / Metaphor",
+      "es": "quitarse la armadura / dejar la defensividad",
+      "reg": "Leadership",
+      "ex": "You cannot peel off your armor if you don't recognize when you're in scarcity mode.",
+      "src": "HBR IdeaCast (Brené Brown)"
+    },
+    {
+      "expr": "get in our own way",
+      "cat": "Idiom",
+      "es": "autosabotearse / ser nuestro propio obstáculo",
+      "reg": "Leadership",
+      "ex": "Leaders must figure out how they are getting in their own way.",
+      "src": "HBR IdeaCast (Brené Brown)"
+    },
+    {
+      "expr": "add up to",
+      "cat": "Phrasal Verb",
+      "es": "sumar para formar / traducirse en",
+      "reg": "Executive-Tech",
+      "ex": "Enterprise architects make sure individual projects add up to a coherent whole.",
+      "src": "TOGAF 10 Crash Course"
+    },
+    {
+      "expr": "drift away from",
+      "cat": "Phrasal Verb",
+      "es": "desviarse de",
+      "reg": "Executive-Tech",
+      "ex": "Under pressure delivery teams take shortcuts and drift away from the design.",
+      "src": "TOGAF 10 Crash Course"
+    },
+    {
+      "expr": "hand over to",
+      "cat": "Phrasal Verb",
+      "es": "entregar el relevo a",
+      "reg": "Executive",
+      "ex": "In Phase F architecture hands over the migration plan to delivery teams.",
+      "src": "TOGAF 10 Crash Course"
+    },
+    {
+      "expr": "switch off",
+      "cat": "Phrasal Verb",
+      "es": "apagar / retirar un sistema legado",
+      "reg": "Executive-Tech",
+      "ex": "In stage three of the transition architecture the old claims tool is switched off.",
+      "src": "TOGAF 10 Crash Course"
+    },
+    {
+      "expr": "rise to the occasion",
+      "cat": "Idiom",
+      "es": "estar a la altura de las circunstancias",
+      "reg": "Leadership",
+      "ex": "When given clear intent and autonomy teams rose to the occasion.",
+      "src": "SAFe Podcast (Luke Hohmann)"
+    },
+    {
+      "expr": "get out of their way",
+      "cat": "Idiom",
+      "es": "quitarse del medio / dar autonomía",
+      "reg": "Leadership",
+      "ex": "If you give people clear intent and get out of their way great execution follows.",
+      "src": "SAFe Podcast (Luke Hohmann)"
+    },
+    {
+      "expr": "low-hanging fruit",
+      "cat": "Idiom",
+      "es": "victorias rápidas / oportunidades fáciles",
+      "reg": "Executive",
+      "ex": "Look for low-hanging fruit—like turning existing products into data-driven services.",
+      "src": "Dr. Westerman (GenAI)"
+    },
+    {
+      "expr": "lean in",
+      "cat": "Phrasal Verb",
+      "es": "prestar atención / involucrarse",
+      "reg": "Executive",
+      "ex": "Lowering your voice slightly at key moments makes executives lean in.",
+      "src": "Jessica Chen (Dec 9)"
+    },
+    {
+      "expr": "tune out",
+      "cat": "Phrasal Verb",
+      "es": "desconectar / dejar de escuchar",
+      "reg": "Conversational-Exec",
+      "ex": "If you overload slides with jargon, stakeholders tune out within minutes.",
+      "src": "Jessica Chen (Dec 9)"
+    },
+    {
+      "expr": "pull someone aside",
+      "cat": "Phrasal Verb",
+      "es": "llevar a alguien aparte para hablar",
+      "reg": "Conversational-Exec",
+      "ex": "After the steering committee, the sponsor pulled me aside to give candid feedback.",
+      "src": "Jessica Chen (Dec 9)"
+    },
+    {
+      "expr": "speak for itself",
+      "cat": "Idiom",
+      "es": "hablar por sí solo",
+      "reg": "Executive",
+      "ex": "Strong technical work rarely speaks for itself—you must frame its business value.",
+      "src": "Jessica Chen (Dec 9)"
+    },
+    {
+      "expr": "pass someone by",
+      "cat": "Phrasal Verb",
+      "es": "pasarle de largo (una oportunidad)",
+      "reg": "Conversational-Exec",
+      "ex": "Without strategic visibility, high-impact leadership opportunities can pass you by.",
+      "src": "Jessica Chen (Dec 9)"
+    },
+    {
+      "expr": "shook me to my core",
+      "cat": "Idiom",
+      "es": "me sacudió profundamente",
+      "reg": "Storytelling-Exec",
+      "ex": "That candid feedback shook me to my core and reshaped how I prepare for meetings.",
+      "src": "Jessica Chen (Dec 9)"
+    }
+  ],
+  "connectors": [
+    {
+      "conn": "sort of / kind of",
+      "fn": "Softener / Hedge",
+      "es": "en cierto modo / como que",
+      "use": "Useful when speaking naturally; avoid overusing in formal C-suite answers",
+      "ex": "Tech giants sort of brought AI into everyday consumer life.",
+      "src": "CXOTalk #768"
+    },
+    {
+      "conn": "and so forth",
+      "fn": "Continuation",
+      "es": "y así sucesivamente / etcétera",
+      "use": "Clean alternative to trailing off with \"etcetera etcetera\"",
+      "ex": "We partnered with NASA Harvard Medical School and so forth.",
+      "src": "CXOTalk #768"
+    },
+    {
+      "conn": "after all",
+      "fn": "Conclusion / Reason",
+      "es": "al fin y al cabo / después de todo",
+      "use": "Strong way to land a core principle at the end of a STAR story",
+      "ex": "After all technology only creates value when workflows change.",
+      "src": "Speaking Gym / Kimi"
+    },
+    {
+      "conn": "as well",
+      "fn": "Addition",
+      "es": "también / además",
+      "use": "Natural end-of-sentence connector (better than repeating \"too\")",
+      "ex": "We redesigned the business model and the operating model as well.",
+      "src": "CXOTalk #768"
+    },
+    {
+      "conn": "in light of that",
+      "fn": "Cause / Context",
+      "es": "a la luz de eso / en vista de ello",
+      "use": "C2 transition linking background context to your action",
+      "ex": "In light of that gap we launched a cross-functional transformation office.",
+      "src": "CXOTalk #768"
+    },
+    {
+      "conn": "in essence",
+      "fn": "Summary",
+      "es": "en esencia / en resumen",
+      "use": "Great for distilling a complex technical point for the Board",
+      "ex": "In essence the rise of data forces organizations to de-silofy.",
+      "src": "CXOTalk #768"
+    },
+    {
+      "conn": "whereas",
+      "fn": "Contrast",
+      "es": "mientras que",
+      "use": "Sharp contrast between legacy state and future state",
+      "ex": "Traditional firms hit a plateau whereas AI-first firms scale exponentially.",
+      "src": "CXOTalk #768"
+    },
+    {
+      "conn": "above and beyond",
+      "fn": "Emphasis / Addition",
+      "es": "más allá de / por encima de",
+      "use": "Highlights leadership initiative beyond your job description",
+      "ex": "How do companies compete above and beyond simply buying tools?",
+      "src": "CXOTalk #768"
+    },
+    {
+      "conn": "that being said",
+      "fn": "Pivot / Nuance",
+      "es": "dicho esto / sin embargo",
+      "use": "Polite C2 pivot when acknowledging an objection before your point",
+      "ex": "That being said we still need human-in-the-loop guardrails.",
+      "src": "Gemini Acordeón"
+    },
+    {
+      "conn": "at the end of the day",
+      "fn": "Synthesis",
+      "es": "al final del día / en última instancia",
+      "use": "Grounded wrap-up phrase before giving your final metric",
+      "ex": "At the end of the day transformation is 70% change management.",
+      "src": "CXOTalk #768"
+    },
+    {
+      "conn": "first and foremost",
+      "fn": "Ordering / Priority",
+      "es": "en primer lugar / ante todo",
+      "use": "Opens a 3-point answer with executive authority",
+      "ex": "First and foremost we needed to give ownership back to business leaders.",
+      "src": "Executive Framing"
+    },
+    {
+      "conn": "last but not least",
+      "fn": "Ordering / Closing",
+      "es": "por último pero no menos importante",
+      "use": "Introduces your final industry or achievement cleanly",
+      "ex": "I worked in banking logistics and last but not least consulting.",
+      "src": "Speaking Gym 2"
+    },
+    {
+      "conn": "in order to",
+      "fn": "Purpose",
+      "es": "para / con el fin de",
+      "use": "Clean formal connector for stating the goal of an architecture decision",
+      "ex": "In order to act on strategy you must reallocate capital and talent.",
+      "src": "McKinsey (Strategy)"
+    },
+    {
+      "conn": "rather than",
+      "fn": "Contrast / Preference",
+      "es": "en lugar de",
+      "use": "High-value C2 contrast for trade-offs (better than \"instead of\" every time)",
+      "ex": "Reuse existing models rather than inventing everything from scratch.",
+      "src": "TOGAF 10 Crash Course"
+    },
+    {
+      "conn": "on the face of it",
+      "fn": "Nuance / Evaluation",
+      "es": "a primera vista / en apariencia",
+      "use": "Great for critiquing a proposal before showing deeper risk",
+      "ex": "These choices make sense on the face of it but lack a scaling plan.",
+      "src": "McKinsey (Strategy)"
+    },
+    {
+      "conn": "in the end",
+      "fn": "Conclusion",
+      "es": "al fin y al cabo / en última instancia",
+      "use": "Natural wrap-up before stating your core takeaway",
+      "ex": "In the end technology provides zero value until workflows change.",
+      "src": "McKinsey / CXOTalk"
+    },
+    {
+      "conn": "regardless of",
+      "fn": "Concession",
+      "es": "sin importar / independientemente de",
+      "use": "Shows firm principles or cross-industry adaptability",
+      "ex": "Lead for impact around mission regardless of external pressure.",
+      "src": "HBR IdeaCast (Brené Brown)"
+    },
+    {
+      "conn": "strictly speaking",
+      "fn": "Precision",
+      "es": "en sentido estricto / con rigor",
+      "use": "Signals analytical precision in technical/executive panels",
+      "ex": "Strictly speaking we never invest in AI—we invest in a business problem.",
+      "src": "Dr. Westerman (GenAI)"
+    },
+    {
+      "conn": "as long as",
+      "fn": "Condition",
+      "es": "siempre y cuando / mientras",
+      "use": "Sets clear governance boundaries or conditions",
+      "ex": "Automation can act intelligently as long as we put guardrails around it.",
+      "src": "Dr. Westerman (GenAI)"
+    },
+    {
+      "conn": "once again",
+      "fn": "Emphasis",
+      "es": "una vez más",
+      "use": "Reinforces a recurring lesson without sounding repetitive",
+      "ex": "Once again transformation is a leadership challenge not just a tech project.",
+      "src": "Dr. Westerman (GenAI)"
+    },
+    {
+      "conn": "by the way",
+      "fn": "Aside / Addition",
+      "es": "por cierto / a propósito",
+      "use": "Natural conversational bridge to add a supporting detail",
+      "ex": "By the way we also extended our roadmapping patterns to include pricing.",
+      "src": "SAFe Podcast (Luke Hohmann)"
+    },
+    {
+      "conn": "in plain terms",
+      "fn": "Simplification",
+      "es": "en términos sencillos",
+      "use": "Ideal when translating TOGAF/technical jargon for a Board or CFO",
+      "ex": "In plain terms Phase A asks whether the vision is worth funding.",
+      "src": "TOGAF 10 Crash Course"
+    },
+    {
+      "conn": "in retrospect",
+      "fn": "Reflection / Hindsight",
+      "es": "en retrospectiva / mirando atrás",
+      "use": "Ideal for STAR Setback stories to show maturity",
+      "ex": "In retrospect, that early friction taught me to align business owners before coding.",
+      "src": "Jessica Chen (Dec 9)"
+    },
+    {
+      "conn": "as a result",
+      "fn": "Cause & Effect",
+      "es": "como resultado / por consiguiente",
+      "use": "Clean transition from your action to the measurable business result",
+      "ex": "We limited WIP to three priorities; as a result, cycle time dropped by 30%.",
+      "src": "Jessica Chen (Dec 9)"
+    },
+    {
+      "conn": "in fact",
+      "fn": "Evidence / Reinforcement",
+      "es": "de hecho",
+      "use": "Adds concrete proof or research right after a bold claim",
+      "ex": "In fact, our unified data hub cut reporting delays from days to real time.",
+      "src": "Jessica Chen (Dec 9)"
+    },
+    {
+      "conn": "by the way",
+      "fn": "Conversational Pivot",
+      "es": "por cierto / dicho sea de paso",
+      "use": "Natural bridge in warm C-suite or panel conversations",
+      "ex": "By the way, that same governance framework later scaled across three business units.",
+      "src": "Jessica Chen (Dec 9)"
     }
   ]
 }

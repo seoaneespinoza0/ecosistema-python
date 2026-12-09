@@ -1,0 +1,192 @@
+PROMPTS PARA NANO BANANA (IMAGENES FALTANTES)
+Guarda cada imagen como <ID>.png dentro de ~/Desarrollo/proyecto_ingles/assets/chunks/
+
+=== Archivo: 21.png | Chunk: mitigate operational risk (Strategy Delivery) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'mitigate operational risk' (mitigar el riesgo operativo), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 22.png | Chunk: actionable insights (Data & BI) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'actionable insights' (hallazgos accionables), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 23.png | Chunk: regulatory compliance (International Cooperation) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'regulatory compliance' (cumplimiento normativo), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 25.png | Chunk: risk mitigation strategy (Risk & Governance) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'risk mitigation strategy' (estrategia de mitigación de riesgos), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 30.png | Chunk: resilient infrastructure (Enterprise Architecture) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'resilient infrastructure' (infraestructura resiliente), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 31.png | Chunk: from gatekeeper to enabler (Enterprise Architecture) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'from gatekeeper to enabler' (de guardián a facilitador estratégico), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 32.png | Chunk: business capability mapping (Enterprise Architecture) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'business capability mapping' (mapeo de capacidades de negocio), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 33.png | Chunk: composable architecture (Enterprise Architecture) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'composable architecture' (arquitectura modular / componible), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 34.png | Chunk: tech debt remediation (Enterprise Architecture) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'tech debt remediation' (remediación de deuda técnica), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 35.png | Chunk: strategic alignment layer (Enterprise Architecture) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'strategic alignment layer' (capa de alineación estratégica), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 36.png | Chunk: create value from technology (Digital Transformation) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'create value from technology' (generar valor a partir de la tecnología), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 37.png | Chunk: data and underlying systems (Enterprise Architecture) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'data and underlying systems' (los datos y los sistemas subyacentes), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 38.png | Chunk: human-in-the-loop oversight (AI & Governance) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'human-in-the-loop oversight' (supervisión humana en el circuito), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 39.png | Chunk: raise the bar across teams (Leadership) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'raise the bar across teams' (elevar el estándar en todos los equipos), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 40.png | Chunk: reduce cognitive load (Leadership) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'reduce cognitive load' (reducir la carga cognitiva), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 41.png | Chunk: governed experimentation (AI & Governance) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'governed experimentation' (experimentación con gobernanza), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 42.png | Chunk: centralized versus decentralized governance (Enterprise Architecture) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'centralized versus decentralized governance' (gobernanza centralizada frente a descentralizada), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 43.png | Chunk: fit-for-purpose architecture (Enterprise Architecture) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'fit-for-purpose architecture' (arquitectura adecuada al propósito), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 44.png | Chunk: bridge the gap from lab to production (Strategy Delivery) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'bridge the gap from lab to production' (cerrar la brecha del laboratorio a producción), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 45.png | Chunk: calibrate risk tolerance (Risk & Governance) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'calibrate risk tolerance' (calibrar la tolerancia al riesgo), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 46.png | Chunk: foster a growth mindset (Leadership) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'foster a growth mindset' (fomentar una mentalidad de crecimiento), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 47.png | Chunk: incremental modernization (Enterprise Architecture) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'incremental modernization' (modernización incremental), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 48.png | Chunk: align incentives and workflows (Change Management) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'align incentives and workflows' (alinear incentivos y flujos de trabajo), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 49.png | Chunk: enforce engineering standards (Enterprise Architecture) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'enforce engineering standards' (hacer cumplir los estándares de ingeniería), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 50.png | Chunk: build organizational capability (Strategy Delivery) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'build organizational capability' (construir capacidad organizacional), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 51.png | Chunk: ownership over obedience (Leadership) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'ownership over obedience' (apropiación por encima de la obediencia), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 52.png | Chunk: move the needle (Leadership) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'move the needle' (mover la aguja / generar impacto real), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 53.png | Chunk: earn commitment vs demand compliance (Leadership) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'earn commitment vs demand compliance' (ganar compromiso vs exigir cumplimiento), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 54.png | Chunk: play the long game (Strategy Delivery) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'play the long game' (jugar a largo plazo), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 55.png | Chunk: psychological safety (Leadership) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'psychological safety' (seguridad psicológica), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 56.png | Chunk: focus on outcomes not outputs (Strategy Delivery) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'focus on outcomes not outputs' (enfocarse en resultados de negocio y no solo entregables), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 57.png | Chunk: break through the glass ceiling (Executive Presence) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'break through the glass ceiling' (romper el techo de cristal), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 58.png | Chunk: dynamic tension between X and Y (Critical Thinking) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'dynamic tension between X and Y' (tensión dinámica entre X e Y), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 59.png | Chunk: creatures of habit (Leadership) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'creatures of habit' (seres de hábitos), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 60.png | Chunk: environment trumps will (Change Management) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'environment trumps will' (el entorno supera a la voluntad), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 61.png | Chunk: retain your center in chaos (Executive Presence) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'retain your center in chaos' (mantener la calma y el centro en el caos), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 62.png | Chunk: be the example and the invitation (Leadership) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'be the example and the invitation' (ser el ejemplo y la invitación), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 63.png | Chunk: cut corners (Risk & Governance) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'cut corners' (tomar atajos / bajar la calidad), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 64.png | Chunk: pass blame (Leadership) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'pass blame' (echar la culpa a otros), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 65.png | Chunk: chain reaction of trust (Stakeholder Management) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'chain reaction of trust' (reacción en cadena de confianza), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 66.png | Chunk: connect the dots (Enterprise Architecture) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'connect the dots' (conectar los puntos / ver el panorama completo), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 67.png | Chunk: hardwired for comfort (Change Management) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'hardwired for comfort' (programado para la comodidad), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 68.png | Chunk: prime real estate (Executive Framing) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'prime real estate' (recurso más valioso / espacio prioritario), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 69.png | Chunk: turn it around (Strategy Delivery) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'turn it around' (darle la vuelta / revertir la situación), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 70.png | Chunk: eye of the storm (Executive Presence) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'eye of the storm' (el ojo de la tormenta), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 71.png | Chunk: inherit a struggling team (Leadership) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'inherit a struggling team' (heredar un equipo con dificultades), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 72.png | Chunk: merge cross-functional teams (Change Management) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'merge cross-functional teams' (fusionar equipos multifuncionales), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 73.png | Chunk: build an environment of trust (Leadership) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'build an environment of trust' (construir un entorno de confianza), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 74.png | Chunk: gain visibility (Stakeholder Management) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'gain visibility' (ganar visibilidad), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 75.png | Chunk: take pride in their results (Leadership) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'take pride in their results' (sentirse orgulloso de sus resultados), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 76.png | Chunk: accelerate overall throughput (Strategy Delivery) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'accelerate overall throughput' (acelerar el flujo / rendimiento general), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 77.png | Chunk: total rewiring of the organization (Digital Transformation) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'total rewiring of the organization' (reconfiguración total de la organización), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 78.png | Chunk: woven throughout the fabric of (Strategy Delivery) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'woven throughout the fabric of' (entretejido en la estructura de), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 79.png | Chunk: de-silofy traditional structures (Enterprise Architecture) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'de-silofy traditional structures' (eliminar los silos tradicionales), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 80.png | Chunk: create value vs capture value (Strategy Delivery) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'create value vs capture value' (crear valor frente a capturar valor), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 81.png | Chunk: marginal cost of serving (Strategy Delivery) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'marginal cost of serving' (costo marginal de atender), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 82.png | Chunk: change the hearts and minds (Change Management) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'change the hearts and minds' (cambiar corazones y mentes (motivación y capacitación)), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 83.png | Chunk: dead zombie projects (Strategy Delivery) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'dead zombie projects' (proyectos zombi sin escalar), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 84.png | Chunk: sequence projects strategically (Strategy Delivery) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'sequence projects strategically' (secuenciar proyectos estratégicamente), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 85.png | Chunk: address bias upfront (pre-design) (AI & Governance) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'address bias upfront (pre-design)' (abordar el sesgo desde el diseño previo), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 86.png | Chunk: learning mandate (Leadership) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'learning mandate' (mandato de aprendizaje), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 87.png | Chunk: shirk on learning (Leadership) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'shirk on learning' (eludir el aprendizaje), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
+=== Archivo: 88.png | Chunk: top-down alignment and bottom-up use cases (Enterprise Architecture) ===
+Prompt: Clean flat modern executive vector illustration, minimal geometric metaphor for 'top-down alignment and bottom-up use cases' (alineación desde arriba y casos de uso desde abajo), navy slate and teal palette, no text, no letters, no words, 4:3 aspect ratio.
+
