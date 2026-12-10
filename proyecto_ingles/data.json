@@ -783,6 +783,110 @@
       "en": "put others at the center",
       "es": "poner a los demás en el centro",
       "ex": "To drive adoption I put business owners at the center of every architecture decision."
+    },
+    {
+      "id": 99,
+      "d": "",
+      "s": "",
+      "en": "stepped into",
+      "es": "",
+      "ex": ""
+    },
+    {
+      "id": 100,
+      "d": "Strategy Delivery",
+      "s": "Dr. Kim Foster (Dec 9)",
+      "en": "check off boxes",
+      "es": "marcar casillas / cumplir por cumplir",
+      "ex": "In legacy PMOs, teams often check off boxes on governance templates without delivering business value."
+    },
+    {
+      "id": 101,
+      "d": "Strategy Delivery",
+      "s": "Dr. Kim Foster (Dec 9)",
+      "en": "go off track",
+      "es": "desviarse del camino / perder el rumbo",
+      "ex": "Without early KPI visibility, multi-year ERP rollouts can easily go off track."
+    },
+    {
+      "id": 102,
+      "d": "Executive Framing",
+      "s": "Dr. Kim Foster (Dec 9)",
+      "en": "look good on paper",
+      "es": "verse bien en el papel",
+      "ex": "Many external consulting frameworks look good on paper, yet fail when confronted with operational reality."
+    },
+    {
+      "id": 103,
+      "d": "Strategy Delivery",
+      "s": "Dr. Kim Foster (Dec 9)",
+      "en": "course correct",
+      "es": "corregir el rumbo",
+      "ex": "Quarterly board reviews allow leadership to course correct before minor bottlenecks become systemic failures."
+    },
+    {
+      "id": 104,
+      "d": "Digital Transformation",
+      "s": "Dr. Kim Foster (Dec 9)",
+      "en": "live on autopilot",
+      "es": "vivir / operar en piloto automático",
+      "ex": "Organizations that operate on autopilot keep funding legacy processes nobody even questions."
+    },
+    {
+      "id": 105,
+      "d": "Digital Transformation",
+      "s": "Dr. Kim Foster (Dec 9)",
+      "en": "hedonic treadmill",
+      "es": "rueda hedónica (ciclo sin satisfacción)",
+      "ex": "Chasing disconnected IT tools puts the enterprise on a hedonic treadmill of constant spend without strategic maturity."
+    },
+    {
+      "id": 106,
+      "d": "Leadership",
+      "s": "Dr. Kim Foster (Dec 9)",
+      "en": "hit pause",
+      "es": "hacer una pausa estratégica",
+      "ex": "Before scaling automation, we had to hit pause and audit which paper workflows actually mattered."
+    },
+    {
+      "id": 107,
+      "d": "Executive Framing",
+      "s": "Dr. Kim Foster (Dec 9)",
+      "en": "climb the wrong mountain",
+      "es": "escalar la montaña equivocada",
+      "ex": "Delivering a complex system on time means nothing if the business is climbing the wrong mountain."
+    },
+    {
+      "id": 108,
+      "d": "Stakeholder Management",
+      "s": "Dr. Kim Foster (Dec 9)",
+      "en": "ruffle some feathers",
+      "es": "incomodar / generar fricción constructiva",
+      "ex": "Challenging legacy departmental silos will inevitably ruffle some feathers, so executive sponsorship is critical."
+    },
+    {
+      "id": 109,
+      "d": "Digital Transformation",
+      "s": "Dr. Kim Foster (Dec 9)",
+      "en": "cling to an outdated identity",
+      "es": "aferrarse a una identidad obsoleta",
+      "ex": "Traditional managers often cling to an outdated identity as command-and-control gatekeepers rather than enablers."
+    },
+    {
+      "id": 110,
+      "d": "Strategy Delivery",
+      "s": "Dr. Kim Foster (Dec 9)",
+      "en": "tip the balance",
+      "es": "inclinar la balanza",
+      "ex": "Consistent small wins in data quality eventually tip the balance toward enterprise-wide adoption."
+    },
+    {
+      "id": 111,
+      "d": "Strategy Delivery",
+      "s": "Dr. Kim Foster (Dec 9)",
+      "en": "slip away in small increments",
+      "es": "escaparse en pequeños incrementos",
+      "ex": "Project budgets and timelines rarely collapse overnight; they slip away in small increments of scope creep."
     }
   ],
   "errors": [
@@ -1440,6 +1544,46 @@
       "reg": "Storytelling-Exec",
       "ex": "That candid feedback shook me to my core and reshaped how I prepare for meetings.",
       "src": "Jessica Chen (Dec 9)"
+    },
+    {
+      "expr": "check off boxes",
+      "cat": "Phrasal Verb / Idiom",
+      "es": "marcar casillas / cumplir por cumplir",
+      "reg": "Conversational-Exec",
+      "ex": "We stopped checking off boxes and tied every milestone to measurable ROI.",
+      "src": "Dr. Kim Foster (Dec 9)"
+    },
+    {
+      "expr": "go off track",
+      "cat": "Idiomatic Phrase",
+      "es": "desviarse del camino / perder el rumbo",
+      "reg": "Executive",
+      "ex": "Early quality gates keep complex architecture migrations from going off track.",
+      "src": "Dr. Kim Foster (Dec 9)"
+    },
+    {
+      "expr": "slip away",
+      "cat": "Phrasal Verb",
+      "es": "escaparse / desvanecerse poco a poco",
+      "reg": "Executive",
+      "ex": "Without strict WIP limits, engineering capacity slips away into unplanned maintenance.",
+      "src": "Dr. Kim Foster (Dec 9)"
+    },
+    {
+      "expr": "ruffle some feathers",
+      "cat": "Idiom",
+      "es": "incomodar / generar fricción",
+      "reg": "Conversational-Exec",
+      "ex": "Decommissioning ten redundant forms ruffled some feathers, yet saved 25 hours a month.",
+      "src": "Dr. Kim Foster (Dec 9)"
+    },
+    {
+      "expr": "tip the balance",
+      "cat": "Idiom",
+      "es": "inclinar la balanza",
+      "reg": "Executive",
+      "ex": "Transparent financial reconciliation tipped the balance in favor of full board approval.",
+      "src": "Dr. Kim Foster (Dec 9)"
     }
   ],
   "connectors": [
